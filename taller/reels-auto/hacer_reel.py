@@ -99,9 +99,8 @@ def cuadro(x0, x1, y, h, alpha=1):
 # Escena 1: gancho
 def e1(im, t, dur):
     s = 1.0 + 0.25 * (1 - ease(t / 0.35))
-    pegar_texto(im, 640, CFG["gancho"], font(BOLD, 132), CREMA, escala=s)
-    if t > 1.0:
-        pegar_texto(im, 1290, "Mira esto 👇".replace(" 👇", ""), font(MED, 60), AMARILLO, alpha=ease((t - 1) / 0.4))
+    pegar_texto(im, 230, CFG["gancho"], font(BOLD, 132), CREMA, escala=s)
+    frasco_en(im, W / 2, 1010 + 10 * math.sin(t * 2.2), escala=0.62 + 0.05 * t / dur)
 
 # Escena 2: problema
 def e2(im, t, dur):
@@ -157,17 +156,36 @@ def e5(im, t, dur):
         im.alpha_composite(capa)
     if t > 1.5:
         c = ease((t - 1.5) / 0.4)
-        pegar_texto(im, 1330, "Escríbeme por mensaje", font(MED, 60), BLANCO, alpha=c)
+        pegar_texto(im, 1330, ("WhatsApp " + CFG["whatsapp"]) if CFG.get("whatsapp") else "Escríbeme por mensaje", font(BOLD, 66), BLANCO, alpha=c)
         if CFG.get("invima"): pegar_texto(im, 1700, CFG["invima"], font(MED, 40), CREMA, alpha=c * 0.8)
 
 ESCENAS = [("s1", 2.4, e1), ("s2", 3.6, e2), ("s3", 3.6, e3), ("s4", 3.4, e4), ("s5", 3.5, e5)]
+
+def hacer_voz():
+    """Una frase por escena; cada escena dura lo que dura su frase."""
+    global ESCENAS
+    from kokoro_onnx import Kokoro
+    base = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+    for f in ("kokoro-v1.0.int8.onnx", "voices-v1.0.bin"):
+        if not os.path.exists(f): subprocess.run(["curl", "-fsSL", "-o", f, base + f], check=True)
+    k = Kokoro("kokoro-v1.0.int8.onnx", "voices-v1.0.bin")
+    pista, nuevas = [], []
+    assert len(CFG["voz"]) == len(ESCENAS), "voz: una frase por escena"
+    for (n, d, fn), frase in zip(ESCENAS, CFG["voz"]):
+        a, sr = k.create(frase, voice=CFG.get("locutor", "ef_dora"), speed=CFG.get("velocidad", 1.0), lang="es-419")
+        dur = math.ceil((max(len(a) / sr + 0.4, 2.0)) * 30) / 30
+        b = np.zeros(int(round(dur * sr)), np.float32); b[int(.1*sr):int(.1*sr)+len(a)] = a[:len(b)-int(.1*sr)]
+        pista.append(b); nuevas.append((n, dur, fn))
+    y = np.concatenate(pista); y = (y / np.abs(y).max() * 0.9 * 32767).astype(np.int16)
+    with wave.open("voz.wav", "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())
+    ESCENAS = nuevas
 
 def musica(dur, archivo="musica.wav", sr=44100):
     t = np.arange(int(dur * sr)) / sr
     acordes = [[220.0, 277.18, 329.63], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63], [196.0, 246.94, 329.63]]
     y = np.zeros_like(t)
     seg = 2.0
-    for i, ac in enumerate(acordes * 4):
+    for i, ac in enumerate(acordes * 12):
         s, e = i * seg, (i + 1) * seg
         m = (t >= s) & (t < e + 0.5)
         tt = t[m] - s
@@ -186,12 +204,14 @@ if __name__ == "__main__":
             im = FONDO.copy().convert("RGBA"); fn(im, dur - 0.1, dur)
             im.convert("RGB").resize((360, 640)).save(f"muestra_{nombre}.jpg", quality=85)
         sys.exit()
+    if CFG.get("voz"): hacer_voz()
     for nombre, dur, fn in ESCENAS: escena(nombre, dur, fn)
     with open("lista.txt", "w") as f:
         for nombre, _, _ in ESCENAS: f.write(f"file '{nombre}.mp4'\n")
     total = sum(d for _, d, _ in ESCENAS)
     musica(total)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-c", "copy", "video.mp4"], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "video.mp4", "-i", "musica.wav", "-map", "0:v", "-map", "1:a",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "video.mp4", "-i", "musica.wav"]
+        + (["-i", "voz.wav", "-filter_complex", "[1:a]volume=0.13[m];[2:a]aresample=44100[v];[m][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]", "-map", "0:v", "-map", "[a]", "-ar", "44100"] if CFG.get("voz") else ["-map", "0:v", "-map", "1:a"]) + [
         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", CFG["salida"]], check=True)
     print("ok", total)

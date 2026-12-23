@@ -4,3 +4,9 @@
 - `fotos.json`: producto del catálogo → foto verde en `fotos-verdes/`.
 - `registro.json`: reels publicados (fecha, producto, gancho, enlaces). No repetir producto ni gancho reciente.
 - Los mp4 publicados van en `/reels/`.
+
+## Voz (desde 23-dic-2026, aprobada por Jairo)
+- Requisitos extra: `pip install --break-system-packages kokoro-onnx soundfile`. El modelo de voz (gratis, ~120 MB) se baja solo la primera vez; no subirlo al repo.
+- En el config: `voz` = lista de 5 frases, una por escena (gancho, problema, producto, beneficios, cierre). Cada escena dura lo que dura su frase. `locutor` (por defecto `ef_dora`, la aprobada), `velocidad`, `whatsapp`.
+- Los textos de pantalla no se parten solos: poner `\n` en gancho, problema y clave. Ver `ejemplo-voz.json`.
+- Sin `voz`, el reel sale solo con música, como antes.
