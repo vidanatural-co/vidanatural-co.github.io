@@ -198,6 +198,23 @@ def musica(dur, archivo="musica.wav", sr=44100):
     y = (y / np.max(np.abs(y)) * 0.6 * 32767).astype(np.int16)
     with wave.open(archivo, "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())
 
+# Efectos de sonido: (escena, segundo, sonido, volumen, instante del golpe dentro del sonido).
+# Los momentos copian los de e1..e5: si cambia una animación, cambiar aquí también.
+def efectos(dur, archivo="efectos.wav", sr=44100):
+    ev = [("s1", .18, "golpe", .50, .18), ("s2", 0, "paso1", .45, .11), ("s2", 1.15, "burbuja", .50, .02),
+          ("s3", 0, "paso2", .50, .26), ("s3", 1.2, "brillo", .28, .36), ("s4", 0, "paso1", .45, .11)]
+    ev += [("s4", .65 + .7 * k, "burbuja2", .45, 0) for k in range(len(LINEAS))]
+    ev += [("s5", 0, "paso2", .45, .26), ("s5", .85, "burbuja", .50, .02), ("s5", 1.55, "aviso", .22, 0)]
+    ini, x = {}, 0
+    for n, d, _ in ESCENAS: ini[n] = x; x += d
+    y = np.zeros(int(dur * sr) + sr * 3, np.float32)
+    carpeta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sonidos")
+    for esc, seg, nombre, vol, pico in ev:
+        with wave.open(os.path.join(carpeta, nombre + ".wav")) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32767
+        i = max(0, int((ini[esc] + seg - pico) * sr)); y[i:i + len(a)] += a * vol
+    y = (np.clip(y[:int(dur * sr)], -1, 1) * 32767).astype(np.int16)
+    with wave.open(archivo, "w") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(y.tobytes())
+
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[2] == "muestras":
         for nombre, dur, fn in ESCENAS:
@@ -211,7 +228,12 @@ if __name__ == "__main__":
     total = sum(d for _, d, _ in ESCENAS)
     musica(total)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "-c", "copy", "video.mp4"], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "video.mp4", "-i", "musica.wav"]
-        + (["-i", "voz.wav", "-filter_complex", "[1:a]volume=0.13[m];[2:a]aresample=44100[v];[m][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]", "-map", "0:v", "-map", "[a]", "-ar", "44100"] if CFG.get("voz") else ["-map", "0:v", "-map", "1:a"]) + [
+    voz, fx = bool(CFG.get("voz")), CFG.get("efectos", True)
+    if fx: efectos(total)
+    pistas = [("musica.wav", 0.13 if voz else 0.6)] + ([("voz.wav", 1)] if voz else []) + ([("efectos.wav", 0.45 if voz else 0.8)] if fx else [])
+    filtro = "".join(f"[{i}:a]aresample=44100,volume={v}[p{i}];" for i, (_, v) in enumerate(pistas, 1))
+    filtro += "".join(f"[p{i}]" for i in range(1, len(pistas) + 1)) + f"amix=inputs={len(pistas)}:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "video.mp4"] + [x for f, _ in pistas for x in ("-i", f)] + [
+        "-filter_complex", filtro, "-map", "0:v", "-map", "[a]", "-ar", "44100",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", CFG["salida"]], check=True)
     print("ok", total)

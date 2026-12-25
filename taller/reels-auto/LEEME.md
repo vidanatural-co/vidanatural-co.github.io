@@ -10,3 +10,9 @@
 - En el config: `voz` = lista de 5 frases, una por escena (gancho, problema, producto, beneficios, cierre). Cada escena dura lo que dura su frase. `locutor` (por defecto `ef_dora`, la aprobada), `velocidad`, `whatsapp`.
 - Los textos de pantalla no se parten solos: poner `\n` en gancho, problema y clave. Ver `ejemplo-voz.json`.
 - Sin `voz`, el reel sale solo con música, como antes.
+
+## Efectos de sonido (desde 24-dic-2026)
+- `sonidos/`: 7 sonidos ya generados con Earshot (github.com/Leonxlnx/earshot, MIT; su autor permite uso comercial sin dar crédito). No hay que instalar Earshot para hacer reels.
+- `hacer_reel.py` los pone solo, en el instante de cada animación. Apagar: `"efectos": false` en el config. Los momentos están en `efectos()`: si cambia una animación, cambiarlos ahí.
+- Otro sonido: `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`, `earshot sfx list`, `earshot sfx render ID -o x.wav` (guardar mono 44100).
+- Descartados: RealSFX (exige biblioteca propia de sonidos y busca momentos que aquí ya se conocen). Openverse: en reserva; la red de Claude no llega a api.openverse.org. Si se usa, solo CC0.

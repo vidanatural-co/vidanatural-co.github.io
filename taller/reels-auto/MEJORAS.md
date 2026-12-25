@@ -17,7 +17,7 @@ Cada semana se revisan y mejoran los 10. "—" = todavía sin evaluar.
 | 4. Voz | 3 | Probar ritmo, pausas y otras voces |
 | 5. Imágenes | 1 | Escenas de la vida real detrás del frasco |
 | 6. Visual del video | 2 | Letras al ritmo de la voz, más movimiento, menos pantalla vacía |
-| 7. Música y sonido | — | Más variedad, siempre libre de derechos |
+| 7. Música y sonido | — | Oír qué dice Jairo de los efectos; después, música con más variedad, libre de derechos |
 | 8. Publicación | — | Comparar horas y portada |
 | 9. Reparto y venta | — | Preguntar a cada cliente dónde vio la publicación |
 | 10. Herramientas y proceso | — | Buscar herramientas gratis; gastar menos uso |
@@ -27,3 +27,4 @@ Son notas de Claude al empezar, no mediciones.
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
 | 23-dic-2026 | Voz y visual | Se agregó voz y el frasco al inicio | Le gustó | Sin publicar todavía |
+| 24-dic-2026 | Música y sonido | Efectos de sonido (Earshot) al ritmo de las animaciones | Pidió tomar la herramienta; falta que oiga la muestra | Sin publicar todavía |
