@@ -43,6 +43,9 @@ Meta: que el primer mensaje se conteste solo: información del producto, pago co
 3. Asistente propio por la vía oficial, con "coexistencia" (mismo número en la app): 1.000 respuestas gratis al mes y luego cerca de $3 cada una, más la IA y la plataforma. Conectores vistos, sin probar: MyChatBot, Bird, Chatbase.
 Reglas para cualquier opción: datos solo de la base de productos y la hoja de precios; no prometer curar ni dar consejo médico (embarazo, enfermedad, medicinas y reclamos pasan a Jairo); pedir los datos de envío solo cuando el cliente ya quiere comprar; nunca pedir tarjetas ni claves; si preguntan, decir que es un asistente automático. No usar programas no oficiales.
 
+## Oferta fija (Jairo, 28-dic-2026)
+Envío gratis a todo el país, desde 1 unidad, y pago al recibir. Decirlo en toda pieza con producto y en los anuncios. No va en las piezas solo de salud.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
