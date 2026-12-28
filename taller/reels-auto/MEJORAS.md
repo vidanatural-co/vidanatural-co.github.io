@@ -46,3 +46,19 @@ Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial,
 | 24-dic-2026 | Earshot | Adoptada; a Jairo le gustó la muestra |
 | 24-dic-2026 | RealSFX | No: exige biblioteca propia de sonidos |
 | 24-dic-2026 | Openverse | En reserva: la red de Claude no llega; solo CC0 |
+
+## Radar de canales: que Claude publique en todas partes (27-dic-2026)
+Meta de Jairo: Claude hace y publica TODO (orgánico y Meta Ads); Jairo solo contesta comentarios y mensajes.
+Cada domingo se revisa 1 fila en rotación (la de revisión más antigua entre las que NO están en "Sí").
+| Canal | ¿Claude puede hoy? | Por qué / qué falta | Última revisión |
+|---|---|---|---|
+| Facebook página VIDA Natural: reel, carrusel, historia con foto | Sí | Composio. Carrusel e historia: sin probar todavía | 27-dic-2026 |
+| Instagram: reel, carrusel, historia | Sí | Composio. Carrusel e historia: sin probar todavía | 27-dic-2026 |
+| Meta Ads | A medias | Windsor.ai tiene acciones de anuncios; falta probarlas. Cada gasto necesita el sí de Jairo | 27-dic-2026 |
+| Grupos de Facebook | No | Meta quitó la conexión oficial en 2024 | 27-dic-2026 |
+| Perfil personal de Facebook | No | Meta solo deja publicar en páginas | 9-dic-2026 |
+| Grupos de WhatsApp de Jairo | No | La vía oficial solo sirve para grupos nuevos creados por ella, máximo 8 personas, cuenta oficial verificada y número fuera de la app WhatsApp Business | 27-dic-2026 |
+| Estados de WhatsApp | No | No se encontró vía oficial | 27-dic-2026 |
+
+Un canal pasa a "Sí" solo si: la vía es oficial de Meta/WhatsApp, es gratis (o Jairo aprueba el costo), no obliga a sacar su número de la app y se probó con una publicación aprobada por Jairo.
+No usar: programas que se hacen pasar por la app de WhatsApp o que manejan la cuenta personal de Facebook. Pueden bloquear el 312 419 3061, que es por donde vende, o su perfil, que Meta ya bloqueó para anuncios. Si aparece uno, se anota, no se instala.
