@@ -21,3 +21,8 @@
 - `carrusel/limpiar_foto.py foto.jpg salida.jpg "zonas de texto" "zona del frasco"` quita los textos sin tocar el frasco. En el config, `foto_catalogo` = esa salida (reemplaza a `foto`). Ver `ejemplo-catalogo.json`. Necesita opencv.
 - `titulo4`: título de la escena de beneficios. Letra nueva: `titulo.ttf` y `texto.ttf` (la misma de los carruseles).
 - Comprobar que la foto del catálogo diga la verdad: la de Gin Sen 6 promete "energía masculina" y ginseng coreano, y la etiqueta no menciona ginseng. No usarla en reels ni anuncios: usar la foto verde.
+
+## Contenido solo de salud (27-dic-2026, aprobado por Jairo)
+- Mezcla por semana, prueba de 4 semanas: lun reel salud+producto, mar carrusel solo salud, mié reel solo salud, jue carrusel salud+producto, vie reel solo producto.
+- Solo salud: sin producto, precio ni WhatsApp. Datos únicamente de fuentes oficiales (MedlinePlus, NIDDK, Mayo Clinic, Manual MSD, OMS, Minsalud), citadas en el texto, y siempre cuándo consultar al médico.
+- Reel: en el config, `escenas` = lista de {dibujo png transparente, titulo, texto} y `voz` con una frase por escena. Ver `ejemplo-salud.json`; los dibujos salen de `dibujos.html` con Playwright. Carrusel: `carrusel/ejemplo-salud.html`.

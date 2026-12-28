@@ -29,7 +29,7 @@ if CFG.get("foto_catalogo"):  # foto del catalogo ya sin textos, 1080x1920
     import cv2
     CAT = cv2.cvtColor(cv2.imread(CFG["foto_catalogo"]), cv2.COLOR_BGR2RGB)
     VELO = np.interp(np.arange(H), [0, 520, 800, 1300, 1600, H], [.72, .55, 0, 0, .7, .85])[:, None, None]
-_o = recortar(CFG["foto"]) if CAT is None else Image.new("RGBA", (10, 20), (0, 0, 0, 255))
+_o = recortar(CFG["foto"]) if CAT is None and CFG.get("foto") else Image.new("RGBA", (10, 20), (0, 0, 0, 255))
 def catalogo(im, dy, z):
     M = np.float32([[z, 0, W / 2 * (1 - z)], [0, z, dy + 850 * (1 - z)]])
     a = cv2.warpAffine(CAT, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
@@ -135,7 +135,7 @@ def e3(im, t, dur):
         pegar_texto(im, 1560 if CAT is not None else 1650, CFG["dosis"], font(MED, 60), AMARILLO, alpha=ease((t - 1.2) / 0.4))
 
 # Escena 4: beneficios
-LINEAS = [tuple(x) for x in CFG["beneficios"]]
+LINEAS = [tuple(x) for x in CFG.get("beneficios", [])]
 def e4(im, t, dur):
     pegar_texto(im, 300, CFG.get("titulo4", "Lo que hace\npor ti"), font(BOLD, 104), CREMA, alpha=ease(t / 0.4))
     for k, (a1, a2) in enumerate(LINEAS):
@@ -178,6 +178,24 @@ def e5(im, t, dur):
         if CFG.get("invima"): pegar_texto(im, 1700, CFG["invima"], font(MED, 40), CREMA, alpha=c * 0.8)
 
 ESCENAS = [("s1", 2.4, e1), ("s2", 3.6, e2), ("s3", 3.6, e3), ("s4", 3.4, e4), ("s5", 3.5, e5)]
+
+# Reel solo de salud: CFG["escenas"] = [{dibujo: png transparente, titulo, texto}], sin producto ni precio
+def escena_salud(e, primera):
+    dib = Image.open(e["dibujo"]).convert("RGBA")
+    def f(im, t, dur):
+        a = ease(t / 0.45); z = 1.15 * (0.9 + 0.1 * a) * (1 + 0.04 * t / dur)
+        d = dib.resize((int(dib.width * z), int(dib.height * z)), Image.LANCZOS)
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        capa.paste(d, (int(W / 2 - d.width / 2), int(610 - d.height / 2 + 12 * math.sin(t * 2))), d)
+        if a < 1: capa.putalpha(capa.getchannel("A").point(lambda v: int(v * a)))
+        im.alpha_composite(capa)
+        pegar_texto(im, 1000, e["titulo"], font(BOLD, 124 if primera else 112), CREMA, alpha=a, dy=40 * (1 - a))
+        if t > 0.7:
+            b = ease((t - 0.7) / 0.4)
+            pegar_texto(im, 1000 + 146 * (e["titulo"].count("\n") + 1) + 30, e["texto"], font(MED, 66), AMARILLO, alpha=b)
+    return f
+if CFG.get("escenas"):
+    ESCENAS = [(f"s{i+1}", 3.5, escena_salud(e, i == 0)) for i, e in enumerate(CFG["escenas"])]
 
 def hacer_voz():
     """Una frase por escena; cada escena dura lo que dura su frase."""
@@ -223,6 +241,9 @@ def efectos(dur, archivo="efectos.wav", sr=44100):
           ("s3", 0, "paso2", .50, .26), ("s3", 1.2, "brillo", .28, .36), ("s4", 0, "paso1", .45, .11)]
     ev += [("s4", .65 + .7 * k, "burbuja2", .45, 0) for k in range(len(LINEAS))]
     ev += [("s5", 0, "paso2", .45, .26), ("s5", .85, "burbuja", .50, .02), ("s5", 1.55, "aviso", .22, 0)]
+    if CFG.get("escenas"):
+        ev = []
+        for n, _, _ in ESCENAS: ev += [(n, 0, "paso1", .45, .11), (n, .75, "burbuja", .45, .02)]
     ini, x = {}, 0
     for n, d, _ in ESCENAS: ini[n] = x; x += d
     y = np.zeros(int(dur * sr) + sr * 3, np.float32)

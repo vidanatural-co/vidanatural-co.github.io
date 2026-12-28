@@ -1,0 +1,44 @@
+{
+ "paleta": 3,
+ "salida": "Semana 1 - Miercoles 6 - Reel solo salud Memoria.mp4",
+ "escenas": [
+  {
+   "dibujo": "d_llave.png",
+   "titulo": "¿Dónde dejé\nlas llaves?",
+   "texto": "4 costumbres que le\nayudan a tu memoria"
+  },
+  {
+   "dibujo": "d_luna.png",
+   "titulo": "1. Duerme bien",
+   "texto": "Entre 7 y 9 horas"
+  },
+  {
+   "dibujo": "d_pasos.png",
+   "titulo": "2. Muévete",
+   "texto": "Una caminata también cuenta"
+  },
+  {
+   "dibujo": "d_lista.png",
+   "titulo": "3. Apunta",
+   "texto": "Lista, calendario\no nota en la nevera"
+  },
+  {
+   "dibujo": "d_pastilla.png",
+   "titulo": "4. Pregunta por\ntus medicinas",
+   "texto": "Algunas afectan la memoria.\nNo las dejes por tu cuenta"
+  },
+  {
+   "dibujo": "d_mensaje.png",
+   "titulo": "Mándaselo al que\npierde las llaves",
+   "texto": "Si los olvidos van en aumento,\nconsulta a tu médico"
+  }
+ ],
+ "voz": [
+  "¿Dónde dejé las llaves? Mira cuatro costumbres que le ayudan a tu memoria.",
+  "Uno. Duerme entre siete y nueve horas. Mientras duermes, tu cerebro ordena lo que viviste en el día.",
+  "Dos. Muévete todos los días. Una caminata también cuenta.",
+  "Tres. Apunta. Una lista en la nevera le quita peso a tu cabeza.",
+  "Cuatro. Si tomas medicinas, pregúntale a tu médico. Algunas afectan la memoria. Pero no las dejes por tu cuenta.",
+  "Y si los olvidos son cada vez más seguidos, consulta. Mándale este video a quien siempre pierde las llaves."
+ ]
+}
