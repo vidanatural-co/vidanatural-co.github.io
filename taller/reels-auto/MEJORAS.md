@@ -15,7 +15,7 @@ Cada semana se revisan y mejoran los 10. "—" = todavía sin evaluar.
 | 2. Gancho | 3 | Alternar 3 tipos y ver cuál trae mensajes |
 | 3. Guion y textos | 3 | WhatsApp y enlace en el texto de Facebook |
 | 4. Voz | 3 | Probar ritmo, pausas y otras voces |
-| 5. Imágenes | 1 | Escenas de la vida real detrás del frasco |
+| 5. Imágenes | 1 | Lograr que el frasco real recortado se vea natural sobre un fondo (luz, sombra, bordes). Escenas de la vida real detrás del frasco |
 | 6. Visual del video | 2 | Letras al ritmo de la voz, más movimiento, menos pantalla vacía |
 | 7. Música y sonido | — | Música con más variedad, libre de derechos |
 | 8. Publicación | — | Comparar horas y portada |
@@ -28,6 +28,7 @@ Son notas de Claude al empezar, no mediciones.
 |---|---|---|---|---|
 | 23-dic-2026 | Voz y visual | Se agregó voz y el frasco al inicio | Le gustó | Sin publicar todavía |
 | 24-dic-2026 | Música y sonido | Efectos de sonido (Earshot) al ritmo de las animaciones | Le gustó la muestra | Sin publicar todavía |
+| 27-dic-2026 | Imágenes | Muestra de carrusel. Frasco real recortado sobre el fondo de la tienda | No se ve del todo bien: queda como mejora pendiente. Mientras, usar la foto del catálogo | Sin publicar |
 
 ## Herramientas (frente 10): se revisan cada domingo
 Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial, funciona en el entorno de Claude y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia.
