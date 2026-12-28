@@ -25,7 +25,7 @@ Son notas de Claude al empezar, no mediciones.
 
 ## Regla de textos según el registro INVIMA (27-dic-2026)
 Mirar el registro antes de escribir. NSA, RSA o PSA = alimento. SD = suplemento dietario.
-- Alimento (todos los Softnaf, Gin Sen 6): nunca decir "suplemento dietario" ni beneficios para la salud (memoria, defensas, digestión, energía). Contar qué es, qué trae, curiosidades, porciones, precio. Pie: registro + qué es según la etiqueta + "No es un medicamento."
+- Alimento (todos los Softnaf, Gin Sen 6): nunca decir "suplemento dietario" ni curar, tratar, aliviar o prevenir. Un beneficio SÍ se puede si se cumplen las tres: (1) con "puede" o "ayuda a", (2) con base científica y aceptado por el INVIMA (Resolución 810 de 2021, arts. 23 a 26), (3) el fabricante confirma la cantidad: vitaminas y minerales como "buena fuente"; probióticos con mínimo 1 millón de UFC por gramo. Ejemplo de la norma para probióticos, con alimentación adecuada y consumo regular: "puede ayudar a normalizar las funciones digestivas". Sin esa confirmación: qué es, qué trae, curiosidades y precio. Melena y otras plantas u hongos: sin beneficio hasta tener una frase aceptada.
 - Suplemento (SD): el INVIMA exige autorizar antes la publicidad. No programar sin confirmarlo con Jairo.
 - Los beneficios de la base de productos NO se copian a publicaciones de alimentos.
 
