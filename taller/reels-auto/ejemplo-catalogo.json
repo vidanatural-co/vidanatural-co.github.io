@@ -1,34 +1,35 @@
 {
  "foto_catalogo": "cat_probi.jpg",
  "paleta": 1,
- "gancho": "Enero, y el pantalón\nse acuerda de\nla natilla",
- "problema": "Buñuelos,\nlechona,\nnatilla…",
- "puente": "días de comer pesado",
- "clave": "y tu digestión\nlo siente",
+ "gancho": "¿Probióticos o\nprebióticos?\nNo son lo mismo",
+ "problema": "Los probióticos son\nbacterias vivas",
+ "puente": "¿Y los prebióticos?",
+ "clave": "La fibra que\nellas comen",
  "nombre": "Probióticos\ny Prebióticos",
  "dosis": "3 al día · te dura 1 mes",
  "beneficios": [
   [
-   "Flora intestinal",
-   "bacterias buenas para ti"
+   "Los dos juntos",
+   "probióticos y prebióticos"
   ],
   [
-   "Fibra",
-   "el alimento de tu flora"
+   "100 caramelos",
+   "blandos, con relleno líquido"
   ],
   [
-   "Digestión ligera",
-   "menos sensación de hinchazón"
+   "33 porciones",
+   "3 caramelos al día"
   ]
  ],
- "invima": "INVIMA NSA-2039-2025 · Suplemento dietario",
+ "invima": "INVIMA NSA-2039-2025 · No es un medicamento",
  "whatsapp": "312 419 3061",
  "salida": "Semana 1 - Lunes 4 - Reel Probioticos.mp4",
  "voz": [
-  "Ya es enero, y el pantalón todavía se acuerda de la natilla.",
-  "Buñuelos, lechona, natilla. Fueron días de comer pesado, y tu digestión lo siente.",
-  "Estos son los Probióticos y Prebióticos. Traen bacterias buenas, y también la fibra que las alimenta.",
-  "Te apoyan para una digestión más ligera. Son tres caramelos blandos al día, y el frasco te dura un mes.",
+  "¿Probióticos o prebióticos? Suenan igual, pero no son lo mismo.",
+  "Los probióticos son bacterias vivas, como las del yogur. ¿Y los prebióticos? Son la fibra que ellas comen.",
+  "Este frasco de Softnaf trae los dos juntos, en un caramelo blando con relleno líquido.",
+  "Son tres caramelos al día, antes de la primera comida. Y el frasco te dura un mes.",
   "¿Los quieres? Escríbeme la palabra probióticos al WhatsApp. Te los envío, y los pagas cuando los recibes."
- ]
+ ],
+ "titulo4": "Lo que trae\nel frasco"
 }

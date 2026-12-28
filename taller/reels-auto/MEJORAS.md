@@ -23,12 +23,19 @@ Cada semana se revisan y mejoran los 10. "—" = todavía sin evaluar.
 | 10. Herramientas y proceso | — | Buscar herramientas gratis; gastar menos uso |
 Son notas de Claude al empezar, no mediciones.
 
+## Regla de textos según el registro INVIMA (27-dic-2026)
+Mirar el registro antes de escribir. NSA, RSA o PSA = alimento. SD = suplemento dietario.
+- Alimento (todos los Softnaf, Gin Sen 6): nunca decir "suplemento dietario" ni beneficios para la salud (memoria, defensas, digestión, energía). Contar qué es, qué trae, curiosidades, porciones, precio. Pie: registro + qué es según la etiqueta + "No es un medicamento."
+- Suplemento (SD): el INVIMA exige autorizar antes la publicidad. No programar sin confirmarlo con Jairo.
+- Los beneficios de la base de productos NO se copian a publicaciones de alimentos.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
 | 23-dic-2026 | Voz y visual | Se agregó voz y el frasco al inicio | Le gustó | Sin publicar todavía |
 | 24-dic-2026 | Música y sonido | Efectos de sonido (Earshot) al ritmo de las animaciones | Le gustó la muestra | Sin publicar todavía |
 | 27-dic-2026 | Imágenes | Muestra de carrusel. Frasco real recortado sobre el fondo de la tienda | No se ve del todo bien: queda como mejora pendiente. Mientras, usar la foto del catálogo | Sin publicar |
+| 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Autorizó la corrección; falta que apruebe las piezas | Sin publicar |
 
 ## Herramientas (frente 10): se revisan cada domingo
 Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial, funciona en el entorno de Claude y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia.
