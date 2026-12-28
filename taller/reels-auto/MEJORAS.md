@@ -36,6 +36,13 @@ Mirar el registro antes de escribir. NSA, RSA o PSA = alimento. SD = suplemento 
 En este orden: (1) clientes distintos que lo compraron en Distry, (2) demanda del mercado (más vendidos de Mercado Libre y anuncios que la competencia lleva meses pagando), (3) existencias, (4) registro INVIMA de alimento, (5) foto disponible. Nunca por gusto ni por fecha. Sin registro anotado, no se publica. Las cifras de ventas no se escriben en este repositorio, que es público.
 De la competencia se adapta la fórmula (gancho, orden, formato), no se copian videos, textos ni testimonios.
 
+## Atención automática en WhatsApp (pedido de Jairo, 28-dic-2026)
+Meta: que el primer mensaje se conteste solo: información del producto, pago contraentrega y datos de envío. Jairo despacha y atiende lo demás. Revisar cada domingo hasta lograrlo.
+1. Mensaje de bienvenida y respuestas rápidas de la app WhatsApp Business: gratis, sin inteligencia artificial.
+2. Meta Business Agent, la IA oficial dentro de la app: las fuentes no coinciden en si ya llegó a todas las cuentas de Colombia ni en cuánto es gratis. Jairo debe mirar si le aparece en Herramientas.
+3. Asistente propio por la vía oficial, con "coexistencia" (mismo número en la app): 1.000 respuestas gratis al mes y luego cerca de $3 cada una, más la IA y la plataforma. Conectores vistos, sin probar: MyChatBot, Bird, Chatbase.
+Reglas para cualquier opción: datos solo de la base de productos y la hoja de precios; no prometer curar ni dar consejo médico (embarazo, enfermedad, medicinas y reclamos pasan a Jairo); pedir los datos de envío solo cuando el cliente ya quiere comprar; nunca pedir tarjetas ni claves; si preguntan, decir que es un asistente automático. No usar programas no oficiales.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
@@ -74,6 +81,7 @@ Cada domingo se revisa 1 fila en rotación (la de revisión más antigua entre l
 | Perfil personal de Facebook | No | Meta solo deja publicar en páginas | 9-dic-2026 |
 | Grupos de WhatsApp de Jairo | No | La vía oficial solo sirve para grupos nuevos creados por ella, máximo 8 personas, cuenta oficial verificada y número fuera de la app WhatsApp Business | 27-dic-2026 |
 | Estados de WhatsApp | No | No se encontró vía oficial | 27-dic-2026 |
+| Contestar los primeros mensajes de WhatsApp | A medias | Pedido de Jairo (28-dic-2026). Claude no puede estar pendiente del WhatsApp. Ver "Atención automática" | 28-dic-2026 |
 
 Un canal pasa a "Sí" solo si: la vía es oficial de Meta/WhatsApp, es gratis (o Jairo aprueba el costo), no obliga a sacar su número de la app y se probó con una publicación aprobada por Jairo.
 No usar: programas que se hacen pasar por la app de WhatsApp o que manejan la cuenta personal de Facebook. Pueden bloquear el 312 419 3061, que es por donde vende, o su perfil, que Meta ya bloqueó para anuncios. Si aparece uno, se anota, no se instala.
