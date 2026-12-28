@@ -29,13 +29,16 @@ Mirar el registro antes de escribir. NSA, RSA o PSA = alimento. SD = suplemento 
 - Suplemento (SD): el INVIMA exige autorizar antes la publicidad. No programar sin confirmarlo con Jairo.
 - Los beneficios de la base de productos NO se copian a publicaciones de alimentos.
 
+## Prueba de horario (aprobada por Jairo, 27-dic-2026)
+5 publicaciones por semana. Semanas 1 y 2 (4 al 15 de enero): 6:35 p. m. Semanas 3 y 4 (18 al 29 de enero): 7:30 p. m. Al final comparar vistas, guardados y mensajes al WhatsApp por formato y por hora. Con tan pocas piezas, el resultado es una pista, no una prueba.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
 | 23-dic-2026 | Voz y visual | Se agregó voz y el frasco al inicio | Le gustó | Sin publicar todavía |
 | 24-dic-2026 | Música y sonido | Efectos de sonido (Earshot) al ritmo de las animaciones | Le gustó la muestra | Sin publicar todavía |
 | 27-dic-2026 | Imágenes | Muestra de carrusel. Frasco real recortado sobre el fondo de la tienda | No se ve del todo bien: queda como mejora pendiente. Mientras, usar la foto del catálogo | Sin publicar |
-| 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Autorizó la corrección; falta que apruebe las piezas | Sin publicar |
+| 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Aprobó las piezas del 4 y el 7 de enero | Sin publicar |
 
 ## Herramientas (frente 10): se revisan cada domingo
 Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial, funciona en el entorno de Claude y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia.
