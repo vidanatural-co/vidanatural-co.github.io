@@ -32,6 +32,10 @@ Mirar el registro antes de escribir. NSA, RSA o PSA = alimento. SD = suplemento 
 ## Prueba de horario (aprobada por Jairo, 27-dic-2026)
 5 publicaciones por semana. Semanas 1 y 2 (4 al 15 de enero): 6:35 p. m. Semanas 3 y 4 (18 al 29 de enero): 7:30 p. m. Al final comparar vistas, guardados y mensajes al WhatsApp por formato y por hora. Con tan pocas piezas, el resultado es una pista, no una prueba.
 
+## Cómo se escoge el producto (27-dic-2026)
+En este orden: (1) clientes distintos que lo compraron en Distry, (2) demanda del mercado (más vendidos de Mercado Libre y anuncios que la competencia lleva meses pagando), (3) existencias, (4) registro INVIMA de alimento, (5) foto disponible. Nunca por gusto ni por fecha. Sin registro anotado, no se publica. Las cifras de ventas no se escriben en este repositorio, que es público.
+De la competencia se adapta la fórmula (gancho, orden, formato), no se copian videos, textos ni testimonios.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|
