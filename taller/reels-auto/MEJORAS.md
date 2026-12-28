@@ -41,6 +41,8 @@ Meta: que el primer mensaje se conteste solo: información del producto, pago co
 1. Mensaje de bienvenida y respuestas rápidas de la app WhatsApp Business: gratis, sin inteligencia artificial.
 2. Meta Business Agent, la IA oficial dentro de la app: las fuentes no coinciden en si ya llegó a todas las cuentas de Colombia ni en cuánto es gratis. Jairo debe mirar si le aparece en Herramientas.
 3. Asistente propio por la vía oficial, con "coexistencia" (mismo número en la app): 1.000 respuestas gratis al mes y luego cerca de $3 cada una, más la IA y la plataforma. Conectores vistos, sin probar: MyChatBot, Bird, Chatbase.
+Descartado por Jairo (28-dic-2026), no volver a proponer: asistente dentro de la tienda web y respuestas rápidas.
+Avisarle solo si aparece algo que cumpla TODO: contesta dentro de WhatsApp; vía oficial de Meta; no arriesga el 312 419 3061; lee los productos y precios de la hoja; costo claro en pesos; permite productos naturales. Mirar primero si Meta Business Agent ya llegó a su cuenta (hoy no le aparece en Herramientas).
 Reglas para cualquier opción: datos solo de la base de productos y la hoja de precios; no prometer curar ni dar consejo médico (embarazo, enfermedad, medicinas y reclamos pasan a Jairo); pedir los datos de envío solo cuando el cliente ya quiere comprar; nunca pedir tarjetas ni claves; si preguntan, decir que es un asistente automático. No usar programas no oficiales.
 
 ## Oferta fija (Jairo, 28-dic-2026)
@@ -84,7 +86,7 @@ Cada domingo se revisa 1 fila en rotación (la de revisión más antigua entre l
 | Perfil personal de Facebook | No | Meta solo deja publicar en páginas | 9-dic-2026 |
 | Grupos de WhatsApp de Jairo | No | La vía oficial solo sirve para grupos nuevos creados por ella, máximo 8 personas, cuenta oficial verificada y número fuera de la app WhatsApp Business | 27-dic-2026 |
 | Estados de WhatsApp | No | No se encontró vía oficial | 27-dic-2026 |
-| Contestar los primeros mensajes de WhatsApp | A medias | Pedido de Jairo (28-dic-2026). Claude no puede estar pendiente del WhatsApp. Ver "Atención automática" | 28-dic-2026 |
+| Contestar los primeros mensajes de WhatsApp | No | Pedido de Jairo. Descartó el asistente en la tienda web y las respuestas rápidas (28-dic-2026): lo quiere DENTRO de WhatsApp. Se revisa TODOS los domingos, además de la fila en rotación | 28-dic-2026 |
 
 Un canal pasa a "Sí" solo si: la vía es oficial de Meta/WhatsApp, es gratis (o Jairo aprueba el costo), no obliga a sacar su número de la app y se probó con una publicación aprobada por Jairo.
 No usar: programas que se hacen pasar por la app de WhatsApp o que manejan la cuenta personal de Facebook. Pueden bloquear el 312 419 3061, que es por donde vende, o su perfil, que Meta ya bloqueó para anuncios. Si aparece uno, se anota, no se instala.
