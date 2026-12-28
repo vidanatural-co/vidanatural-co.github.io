@@ -73,16 +73,16 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
 ## Vitamina C Softnaf 1.000 mg
 - **Precio:** $70.000
 - **Categoría:** Defensas y nutrición
-- **Gancho:** Tus defensas al día con un caramelo blando sabor naranja.
+- **Gancho:** Tus defensas al día con caramelos blandos sabor naranja.
 - **Ideal para:** Personas que se enferman seguido, quienes quieren reforzar sus defensas y a quienes no les gusta tragar pastillas.
 - **Qué es:** 1.000 mg de vitamina C en caramelo blando de gelatina con relleno líquido, sabor naranja.
 - **Beneficios:**
   - Defensas: la vitamina C apoya el funcionamiento normal de tu sistema inmune.
   - Protección antioxidante: ayuda a proteger tus células del desgaste diario.
   - Piel y colágeno: participa en la formación natural de colágeno.
-  - Fácil de tomar: un caramelo blando al día, sin pastillas duras.
+  - Fácil de tomar: caramelos blandos, sin pastillas duras.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando sabor naranja
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente con alimentos.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Aceite de Orégano 6.000 mg con Semilla Negra
 - **Nombre en el inventario de Leal:** VITAMINA C SANAF🔹️
@@ -98,9 +98,9 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Calma: la ashwagandha es una planta adaptógena que ayuda a tu cuerpo a manejar el estrés.
   - Mejor descanso: apoya un sueño más tranquilo y reparador.
   - Menos agotamiento: contribuye a reducir el cansancio que deja el estrés.
-  - Fácil de tomar: un caramelo blando en la noche.
+  - Fácil de tomar: caramelos blandos en la noche.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente en la noche.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente en la noche.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Magnesium Complex
 - **Nombre en el inventario de Leal:** ASHAGUA SANAF🔹️
@@ -235,16 +235,16 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
 ## Vitamina E Softnaf 1.000 mg
 - **Precio:** $70.000
 - **Categoría:** Belleza y piel
-- **Gancho:** Tu piel protegida desde adentro, en un caramelo al día.
+- **Gancho:** Tu piel protegida desde adentro, en caramelos blandos.
 - **Ideal para:** Personas que quieren cuidar su piel, adultos que buscan protección antioxidante y quienes no les gusta tragar pastillas.
 - **Qué es:** 1.000 mg de vitamina E en caramelo blando de gelatina con relleno líquido.
 - **Beneficios:**
   - Protección antioxidante: la vitamina E ayuda a proteger tus células del desgaste diario.
   - Piel: contribuye a mantener tu piel nutrida y saludable.
   - Juventud: apoya a tu cuerpo frente al envejecimiento prematuro.
-  - Fácil de tomar: un caramelo blando al día.
+  - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con comida.
+- **Modo de uso:** 3 caramelos blandos al día con comida.
 - **Registro / origen:** INVIMA NSA-2038-2025
 - **Se combina con:** Biotina Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** VITAMINA E SANAF🔹️
@@ -280,7 +280,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Antioxidantes: ayuda a proteger tu cuerpo del desgaste diario.
   - Piel: apoya una piel con más vitalidad.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente con la comida principal.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente con la comida principal.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Vitamina E Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** RESVERA Y B3 SANAF 🔹️
@@ -298,7 +298,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Equilibrio: ayuda a mantener el balance de minerales de tu cuerpo.
   - Sin amargor: en caramelo blando, fácil de tomar.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente con alimentos.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
 - **Registro / origen:** INVIMA NSA-2038-2025
 - **Se combina con:** Ashwagandha Softnaf 500 mg
 - **Nombre en el inventario de Leal:** CLORURO MAGNESI SANAF
@@ -332,9 +332,9 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Cabello: la biotina contribuye al mantenimiento de un cabello sano.
   - Uñas: apoya uñas más fuertes.
   - Piel: ayuda a mantener una piel saludable.
-  - Fácil de tomar: un caramelo blando al día.
+  - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con comida.
+- **Modo de uso:** 3 caramelos blandos al día con comida.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Colgenwell
 - **Nombre en el inventario de Leal:** BIOTINA SANAF🔹️
@@ -397,16 +397,16 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
 ## Calostro Bovino Softnaf 500 mg
 - **Precio:** $70.000
 - **Categoría:** Defensas y nutrición, Digestión
-- **Gancho:** Defensas e intestino fuertes, en un caramelo al día.
+- **Gancho:** Defensas e intestino fuertes, en caramelos blandos.
 - **Ideal para:** Personas que se enferman seguido, quienes tienen el estómago delicado y quienes entrenan.
 - **Qué es:** 500 mg de calostro bovino purificado en caramelo blando con relleno líquido.
 - **Beneficios:**
   - Defensas: el calostro aporta inmunoglobulinas que apoyan tu sistema inmune.
   - Intestino: contribuye a mantener una barrera intestinal saludable.
   - Recuperación: apoya la recuperación de tu cuerpo.
-  - Fácil de tomar: un caramelo blando al día.
+  - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con agua.
+- **Modo de uso:** 3 caramelos blandos al día con agua.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** CALOSTRO BOVIN SANAF
@@ -424,7 +424,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Digestión ligera: apoya una mejor digestión y menos sensación de hinchazón.
   - Protección: el relleno líquido protege las bacterias del ácido del estómago.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente antes de la primera comida.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente antes de la primera comida.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Orégano Softnaf 500 mg
 - **Nombre en el inventario de Leal:** PROBIOTICOS SANAF🔹️
@@ -548,9 +548,9 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Huesos: la vitamina D ayuda a tu cuerpo a aprovechar el calcio.
   - Defensas: contribuye al funcionamiento normal de tu sistema inmune.
   - Músculos: apoya su funcionamiento normal.
-  - Fácil de tomar: un caramelo blando al día.
+  - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con una comida que tenga grasas saludables.
+- **Modo de uso:** 3 caramelos blandos al día con una comida que tenga grasas saludables.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Calci+
 - **Nombre en el inventario de Leal:** VITAMINA D SANAF
@@ -568,7 +568,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Digestión: el citrato apoya el buen funcionamiento intestinal.
   - Suave con tu estómago: en caramelo blando.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente con alimentos.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Melatonina Softnaf
 - **Nombre en el inventario de Leal:** CITRATO MALATO SANAF
@@ -586,7 +586,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Sin sabor picante: el caramelo blando lo hace fácil de tomar.
   - Natural: extracto de planta.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con comida.
+- **Modo de uso:** 3 caramelos blandos al día con comida.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Probióticos y Prebióticos Softnaf
 - **Nombre en el inventario de Leal:** OREGANO SANAF
@@ -602,9 +602,9 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Vías urinarias: el arándano rojo contribuye a su cuidado natural.
   - Antioxidantes: rico en compuestos antioxidantes.
   - Ideal para la mujer: un apoyo diario y sencillo.
-  - Fácil de tomar: un caramelo blando al día con agua.
+  - Fácil de tomar: caramelos blandos, con agua.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día con abundante agua.
+- **Modo de uso:** 3 caramelos blandos al día con abundante agua.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** CRANBERRY SANAF
@@ -622,7 +622,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Aliado de tu rutina: un buen complemento si cuidas tu peso con dieta y ejercicio.
   - Sin acidez: no daña el esmalte de tus dientes como el vinagre líquido.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, antes de la comida principal.
+- **Modo de uso:** 3 caramelos blandos al día, antes de la comida principal.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Probióticos y Prebióticos Softnaf
 - **Nombre en el inventario de Leal:** VINAGRE MANZA SANAF
@@ -631,16 +631,16 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
 ## Calcio Softnaf 500 mg
 - **Precio:** $70.000
 - **Categoría:** Articulaciones y huesos
-- **Gancho:** Huesos fuertes, en un caramelo al día.
+- **Gancho:** Huesos fuertes, en caramelos blandos.
 - **Ideal para:** Adultos y personas mayores que quieren cuidar sus huesos y quienes consumen pocos lácteos.
 - **Qué es:** 500 mg de calcio en caramelo blando con relleno líquido.
 - **Beneficios:**
   - Huesos: el calcio es necesario para mantener tus huesos y dientes.
   - Músculos: contribuye a su funcionamiento normal.
   - Nervios: participa en la transmisión nerviosa.
-  - Fácil de tomar: un caramelo blando al día.
+  - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
-- **Modo de uso:** 1 caramelo blando al día, preferiblemente con comida.
+- **Modo de uso:** 3 caramelos blandos al día, preferiblemente con comida.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Vitamina D Softnaf
 - **Nombre en el inventario de Leal:** CALCIO SANAF CAP
