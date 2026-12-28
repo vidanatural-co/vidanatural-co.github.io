@@ -5,7 +5,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
 F = "/usr/share/fonts/truetype/google-fonts/"
-BOLD, MED = F + "Poppins-Bold.ttf", F + "Poppins-Medium.ttf"
+AQUI = os.path.dirname(os.path.abspath(__file__))
+BOLD, MED = os.path.join(AQUI, "titulo.ttf"), os.path.join(AQUI, "texto.ttf")
 PALETAS = [((12, 52, 40), (22, 84, 62)), ((40, 22, 70), (70, 40, 110)), ((15, 40, 75), (30, 70, 120)), ((70, 25, 30), (110, 45, 50))]
 VERDE, VERDE2 = PALETAS[CFG.get("paleta", 0) % len(PALETAS)]
 CREMA, AMARILLO, BLANCO = (255, 246, 229), (245, 197, 66), (255, 255, 255)
@@ -23,7 +24,17 @@ def recortar(ruta):
     if ruta.lower().endswith(".png"): return Image.open(ruta).convert("RGBA")
     from rembg import remove, new_session
     return remove(Image.open(ruta).convert("RGB"), session=new_session("isnet-general-use")).convert("RGBA")
-_o = recortar(CFG["foto"])
+CAT = None
+if CFG.get("foto_catalogo"):  # foto del catalogo ya sin textos, 1080x1920
+    import cv2
+    CAT = cv2.cvtColor(cv2.imread(CFG["foto_catalogo"]), cv2.COLOR_BGR2RGB)
+    VELO = np.interp(np.arange(H), [0, 520, 800, 1300, 1600, H], [.72, .55, 0, 0, .7, .85])[:, None, None]
+_o = recortar(CFG["foto"]) if CAT is None else Image.new("RGBA", (10, 20), (0, 0, 0, 255))
+def catalogo(im, dy, z):
+    M = np.float32([[z, 0, W / 2 * (1 - z)], [0, z, dy + 850 * (1 - z)]])
+    a = cv2.warpAffine(CAT, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    a = (a * (1 - VELO)).astype(np.uint8)
+    im.paste(Image.fromarray(a).convert("RGBA"), (0, 0))
 _a = _o.getchannel("A").point(lambda v: 0 if v < 40 else v)
 _o.putalpha(_a)
 FRASCO = _o.crop(_a.getbbox())
@@ -99,8 +110,11 @@ def cuadro(x0, x1, y, h, alpha=1):
 # Escena 1: gancho
 def e1(im, t, dur):
     s = 1.0 + 0.25 * (1 - ease(t / 0.35))
+    if CAT is not None:
+        catalogo(im, 190, 1.0 + 0.05 * t / dur)
+        return pegar_texto(im, 130, CFG["gancho"], font(BOLD, 118), CREMA, escala=s)
     pegar_texto(im, 230, CFG["gancho"], font(BOLD, 132), CREMA, escala=s)
-    frasco_en(im, W / 2, 1010 + 10 * math.sin(t * 2.2), escala=0.62 + 0.05 * t / dur)
+    frasco_en(im, W / 2, 770 + 10 * math.sin(t * 2.2), escala=0.75 + 0.05 * t / dur)
 
 # Escena 2: problema
 def e2(im, t, dur):
@@ -114,15 +128,16 @@ def e2(im, t, dur):
 def e3(im, t, dur):
     a = ease(t / 0.6)
     flota = 12 * math.sin(t * 2.2)
-    frasco_en(im, W / 2, 470 + 260 * (1 - a) + flota, escala=0.9 + 0.06 * t / dur, angulo=6 * (1 - a), alpha=a, brillo=max(0, (t - 0.8) / 1.6))
+    if CAT is not None: catalogo(im, 90, 1.06 + 0.08 * t / dur)
+    else: frasco_en(im, W / 2, 470 + 260 * (1 - a) + flota, escala=0.9 + 0.06 * t / dur, angulo=6 * (1 - a), alpha=a, brillo=max(0, (t - 0.8) / 1.6))
     pegar_texto(im, 170, CFG["nombre"], font(BOLD, 100), CREMA, alpha=a)
     if t > 1.2:
-        pegar_texto(im, 1620, CFG["dosis"], font(MED, 60), AMARILLO, alpha=ease((t - 1.2) / 0.4))
+        pegar_texto(im, 1560 if CAT is not None else 1650, CFG["dosis"], font(MED, 60), AMARILLO, alpha=ease((t - 1.2) / 0.4))
 
 # Escena 4: beneficios
 LINEAS = [tuple(x) for x in CFG["beneficios"]]
 def e4(im, t, dur):
-    pegar_texto(im, 300, "Lo que hace\npor ti", font(BOLD, 104), CREMA, alpha=ease(t / 0.4))
+    pegar_texto(im, 300, CFG.get("titulo4", "Lo que hace\npor ti"), font(BOLD, 104), CREMA, alpha=ease(t / 0.4))
     for k, (a1, a2) in enumerate(LINEAS):
         t0 = 0.6 + k * 0.7
         if t < t0: continue
@@ -144,7 +159,10 @@ def e4(im, t, dur):
 # Escena 5: cierre
 def e5(im, t, dur):
     a = ease(t / 0.4)
-    frasco_en(im, W / 2, 160 + 8 * math.sin(t * 2.2), escala=0.42, alpha=a)
+    if CAT is not None:
+        c = Image.fromarray(CAT[395:1320, 200:880]).resize((397, 540), Image.LANCZOS)
+        m = Image.new("L", c.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 396, 539), 44, fill=int(255 * a)); im.paste(c, (int(W / 2 - 198), 150), m)
+    else: frasco_en(im, W / 2, 160 + 8 * math.sin(t * 2.2), escala=0.42, alpha=a)
     pegar_texto(im, 720, "Pídelo por\nWhatsApp", font(BOLD, 120), CREMA, alpha=a, dy=40 * (1 - a))
     if t > 0.8:
         b = ease((t - 0.8) / 0.4)

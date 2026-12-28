@@ -494,9 +494,9 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Piel firme: el colágeno hidrolizado apoya la elasticidad de tu piel.
   - Cabello y uñas: la biotina contribuye a su fortaleza.
   - Articulaciones: el colágeno apoya tus cartílagos.
-  - Práctico: una cápsula al día.
-- **Presentación:** 100 cápsulas blandas
-- **Modo de uso:** 1 cápsula blanda al día con una comida principal.
+  - Práctico: cápsulas blandas fáciles de tomar.
+- **Presentación:** 100 cápsulas blandas · 33 porciones (te dura 1 mes)
+- **Modo de uso:** 3 cápsulas blandas al día con una comida principal.
 - **Registro / origen:** INVIMA NSA-2039-2025
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** COLAGE HIDRO BIOTINA SANAF🔹️

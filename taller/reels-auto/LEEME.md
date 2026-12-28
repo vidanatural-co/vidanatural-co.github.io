@@ -16,3 +16,8 @@
 - `hacer_reel.py` los pone solo, en el instante de cada animación. Apagar: `"efectos": false` en el config. Los momentos están en `efectos()`: si cambia una animación, cambiarlos ahí.
 - Otro sonido: `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`, `earshot sfx list`, `earshot sfx render ID -o x.wav` (guardar mono 44100).
 - Descartados: RealSFX (exige biblioteca propia de sonidos y busca momentos que aquí ya se conocen). Openverse: en reserva; la red de Claude no llega a api.openverse.org. Si se usa, solo CC0.
+
+## Foto del catálogo de fondo (27-dic-2026, regla de Jairo)
+- `carrusel/limpiar_foto.py foto.jpg salida.jpg "zonas de texto" "zona del frasco"` quita los textos sin tocar el frasco. En el config, `foto_catalogo` = esa salida (reemplaza a `foto`). Ver `ejemplo-catalogo.json`. Necesita opencv.
+- `titulo4`: título de la escena de beneficios. Letra nueva: `titulo.ttf` y `texto.ttf` (la misma de los carruseles).
+- Comprobar que la foto del catálogo diga la verdad: la de Gin Sen 6 promete "energía masculina" y ginseng coreano, y la etiqueta no menciona ginseng. No usarla en reels ni anuncios: usar la foto verde.
