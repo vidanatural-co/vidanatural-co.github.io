@@ -29,7 +29,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Antioxidantes: el extracto de frutos del bosque aporta antioxidantes naturales.
 - **Presentación:** 900 g · 30 porciones (te dura 1 mes) · Frutos del bosque · Endulzado con stevia
 - **Modo de uso:** 1 porción (30 g) en 250 a 300 ml de agua o leche descremada, después de entrenar o entre comidas.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Calostro Bovino Sanaf
 - **Nombre en el inventario de Leal:** POLVO CALCIO SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/growxure.html
@@ -47,7 +47,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Defensa antioxidante: el agraz y el açaí son ricos en antioxidantes.
 - **Presentación:** 900 g · 30 porciones (te dura 1 mes) · Vainilla · Endulzado con stevia
 - **Modo de uso:** 30 g en 250 ml de agua o bebida vegetal, una vez al día, preferiblemente en ayunas.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Growxure Proteína
 - **Nombre en el inventario de Leal:** POLVO CALOSTRO BOVINO sanaf
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/calostro.html
@@ -155,7 +155,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Antioxidantes: el ajonjolí aporta antioxidantes naturales.
 - **Presentación:** 900 g · 30 porciones (te dura 1 mes) · Uva · Endulzado con stevia
 - **Modo de uso:** 30 g en 250 ml de agua o leche descremada, una vez al día.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Coll4gen M4X
 - **Nombre en el inventario de Leal:** POLVO CLORURO SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/megflx.html
@@ -173,7 +173,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Defensas: el ganoderma es un hongo conocido por apoyar el sistema inmune.
 - **Presentación:** 900 g · 30 porciones (te dura 1 mes) · Cookies & cream · Endulzado con stevia
 - **Modo de uso:** 30 g en 250 ml de agua o leche descremada, una vez al día.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** POLVO CALAGE HIDRO SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/colgenwell.html
@@ -353,7 +353,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Antioxidantes: con resveratrol.
 - **Presentación:** 900 g · 30 porciones (te dura 1 mes) · Coco · Endulzado con stevia
 - **Modo de uso:** 30 g en 250 ml de agua o leche descremada, una vez al día.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** POLVO COLAGEN MARINO SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/marinq.html
@@ -857,7 +857,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Nutrición: proteína de soya y frutas.
 - **Presentación:** 400 g · 13 porciones (te dura 2 semanas) · Frutos amarillos
 - **Modo de uso:** 2 cucharadas (30 g) en un vaso de agua o tu bebida favorita, una vez al día.
-- **Registro / origen:** INVIMA RSA-0015487-2021
+- **Registro / origen:** Registro vencido el 19-nov-2026, no mostrarlo
 - **Se combina con:** Magnesio Triple Softnaf (Citrato, Glicinato y Malato)
 - **Nombre en el inventario de Leal:** K CITRATO POTASIO🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/citrato-potasio.html
