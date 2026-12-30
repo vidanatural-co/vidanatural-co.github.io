@@ -1,7 +1,13 @@
 {
- "foto": "v097.jpg",
- "paleta": 0,
- "gancho": "¿Cuántos frascos\nhay en tu mesa\nde noche?",
+ "foto_catalogo": "fb.jpg",
+ "recorte_cierre": [
+  330,
+  1420,
+  139,
+  941
+ ],
+ "paleta": 2,
+ "gancho": "¿Cuántos frascos hay\nen tu mesa de noche?",
  "problema": "El colágeno, el omega,\nla cúrcuma, el magnesio…",
  "puente": "¿Y si vinieran juntos?",
  "clave": "En una sola\ncopa al día",

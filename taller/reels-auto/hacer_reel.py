@@ -160,7 +160,8 @@ def e4(im, t, dur):
 def e5(im, t, dur):
     a = ease(t / 0.4)
     if CAT is not None:
-        c = Image.fromarray(CAT[395:1320, 200:880]).resize((397, 540), Image.LANCZOS)
+        ry0, ry1, rx0, rx1 = CFG.get("recorte_cierre", [395, 1320, 200, 880])
+        c = Image.fromarray(CAT[ry0:ry1, rx0:rx1]).resize((397, 540), Image.LANCZOS)
         m = Image.new("L", c.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 396, 539), 44, fill=int(255 * a)); im.paste(c, (int(W / 2 - 198), 150), m)
     else: frasco_en(im, W / 2, 160 + 8 * math.sin(t * 2.2), escala=0.42, alpha=a)
     pegar_texto(im, 720, "Pídelo por\nWhatsApp", font(BOLD, 120), CREMA, alpha=a, dy=40 * (1 - a))

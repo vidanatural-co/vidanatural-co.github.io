@@ -31,3 +31,9 @@
 - `python3 oir.py reel.mp4` escribe lo que se entiende. Compararlo con `voz` del config. Si el nombre del producto, la dosis, el precio, la palabra clave o un aviso de salud no se entienden, cambiar cómo está escrita la frase y volver a armar.
 - No es oído humano: dice si las palabras se entienden, no si la voz suena bonita, natural o con emoción. Puede equivocarse con marcas (Softnaf, Gin Sen 6) y puntuación: eso solo no obliga a cambiar.
 - Aprendido: escribir "ashwagandha" normal en la voz; "asuagánda" sonaba mal. Evitar comas que corten la frase ("significa, olor a caballo").
+
+## Fotos del catálogo: segunda forma de limpiarlas (29-dic-2026)
+- `carrusel/limpiar_foto2.py`: para fotos con mucho texto o botones. En la llamada `go(...)` del final se escriben, sobre la foto de 540x960: zonas de texto, zonas que se borran completas y zonas del frasco que NO se tocan. Ejemplos: Ashwagandha y Blue Line (salidas en `semana2/fa.jpg` y `fb.jpg`).
+- Mirar el resultado ampliado junto al frasco: allí quedan restos de letras.
+- `recorte_cierre` en el config = [y0, y1, x0, x1] sobre 1080x1920, para que el frasco salga entero en la última escena.
+- En reels con producto usar SIEMPRE la foto del catálogo (regla de Jairo); la verde recortada solo si la del catálogo no sirve.

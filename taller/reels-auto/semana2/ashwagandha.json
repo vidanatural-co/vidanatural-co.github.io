@@ -1,5 +1,11 @@
 {
- "foto": "v043.jpg",
+ "foto_catalogo": "fa.jpg",
+ "recorte_cierre": [
+  560,
+  1440,
+  216,
+  863
+ ],
  "paleta": 3,
  "gancho": "Su nombre\nsignifica\n“olor a caballo”",
  "problema": "No es broma: dicen\nque así huele la raíz",
