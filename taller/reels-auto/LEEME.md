@@ -26,3 +26,8 @@
 - Mezcla por semana, prueba de 4 semanas: lun reel salud+producto, mar carrusel solo salud, mié reel solo salud, jue carrusel salud+producto, vie reel solo producto.
 - Solo salud: sin producto, precio ni WhatsApp. Datos únicamente de fuentes oficiales (MedlinePlus, NIDDK, Mayo Clinic, Manual MSD, OMS, Minsalud), citadas en el texto, y siempre cuándo consultar al médico.
 - Reel: en el config, `escenas` = lista de {dibujo png transparente, titulo, texto} y `voz` con una frase por escena. Ver `ejemplo-salud.json`; los dibujos salen de `dibujos.html` con Playwright. Carrusel: `carrusel/ejemplo-salud.html`.
+
+## Revisar la voz (29-dic-2026, OBLIGATORIO antes de programar un reel)
+- `python3 oir.py reel.mp4` escribe lo que se entiende. Compararlo con `voz` del config. Si el nombre del producto, la dosis, el precio, la palabra clave o un aviso de salud no se entienden, cambiar cómo está escrita la frase y volver a armar.
+- No es oído humano: dice si las palabras se entienden, no si la voz suena bonita, natural o con emoción. Puede equivocarse con marcas (Softnaf, Gin Sen 6) y puntuación: eso solo no obliga a cambiar.
+- Aprendido: escribir "ashwagandha" normal en la voz; "asuagánda" sonaba mal. Evitar comas que corten la frase ("significa, olor a caballo").

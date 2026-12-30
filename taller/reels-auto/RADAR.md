@@ -36,3 +36,14 @@ Punto de partida, estudio del 22-dic-2026 (sin enlaces guardados): Melena de Le�
 | Semana | Reel FB | Reel IG | Carrusel FB | Carrusel IG | Guardados + compartidos | Mensajes (los cuenta Jairo) |
 |---|---|---|---|---|---|---|
 | 9 al 15-dic-2026 (3 reels) | 249 | 5 | — | — | — | — |
+
+## Cola de herramientas para vender más y mejor (Jairo, 29-dic-2026: skills, plugins, conectores y lo que sirva)
+Se revisa 1 cada domingo y se agregan las nuevas. Nada se instala, conecta ni paga sin el sí de Jairo. "Vista" = solo se leyó su descripción.
+| Herramienta | Tipo | Para qué dice servir | Estado |
+|---|---|---|---|
+| sherpa-onnx + Whisper small | Programa gratis | Pasar la voz a texto y revisar pronunciación | ADOPTADA 29-dic-2026, probada en 8 reels (`oir.py`) |
+| Social Media Skills | Plugin, comunidad | 106 habilidades de redes: guion, video, analítica | Vista, sin revisar |
+| Windsor.ai for Social Media | Plugin, socio | Publicar reels, carruseles e historias y medir | Vista; el cupo gratis de Windsor de Jairo está lleno |
+| Motion Creative Analytics | Conector | Analizar anuncios propios y de la competencia | Vista; confirmar costo |
+| Athenous Marketing Skills | Plugin, comunidad | 50 métodos de mercadeo sin cuenta | Vista; promociona un producto pago |
+| Supermetrics | Plugin, socio | Métricas de anuncios y redes | Vista; confirmar costo |
