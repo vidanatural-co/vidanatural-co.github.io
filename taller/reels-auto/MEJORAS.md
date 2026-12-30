@@ -76,6 +76,9 @@ Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial,
 |---|---|---|
 | 24-dic-2026 | Earshot | Adoptada; a Jairo le gustó la muestra |
 | 24-dic-2026 | RealSFX | No: exige biblioteca propia de sonidos |
+| 30-dic-2026 | ElevenLabs por Composio | Candidata, sin probar: cerca de US$0,08 por 1.000 letras, sin cuenta propia. Falta el sí de Jairo al gasto |
+| 30-dic-2026 | Pexels por Composio (clips con gente real) | Candidata, sin probar: Jairo debe conectar una llave gratis |
+| 30-dic-2026 | Bajar clips de Mixkit o Pexels directo | No: el sitio rechaza a Claude (403) |
 | 24-dic-2026 | Openverse | En reserva: la red de Claude no llega; solo CC0 |
 
 ## Radar de canales: que Claude publique en todas partes (27-dic-2026)

@@ -16,6 +16,13 @@ Faltan: 4 anunciantes de Melena de León, colágeno, drenaje o NAD con anuncios 
 ## Tabla de ganadores (una fila por anuncio o publicación; no borrar, marcar "apagado")
 | Primera vez visto | Página | Tema | Formato y duración | Gancho (tipo, no copiar el texto) | Oferta y llamado | Días activo / vistas | Estado | Enlace |
 |---|---|---|---|---|---|---|---|---|
+| 30-dic-2026 | Be well | Bienestar femenino | Video 88 s | Testimonio: edad y etapa de la vida | Compra en su página | 251 días | Activo | [ver](https://www.facebook.com/ads/library/?id=1382955430516154) |
+| 30-dic-2026 | Moolic.co | Probióticos | Video 57 s | Persona a cámara con la barriga de fondo | Producto en la mano | 370 días | Activo | [ver](https://www.facebook.com/ads/library/?id=1633659364268636) |
+| 30-dic-2026 | Tiendas Maka Colombia | Colágeno | Video 23 s | Tres cambios seguidos | Pago contraentrega | 488 días | Activo | [ver](https://www.facebook.com/ads/library/?id=783798510819075) |
+| 30-dic-2026 | HomeCol Online | Suplemento de mujer | Video 55 s | Persona frente al espejo con un problema de ropa | Envío gratis y paga en casa | 306 días | Activo | [ver](https://www.facebook.com/ads/library/?id=2146242229473071) |
+| 30-dic-2026 | nutrifresh.col | Digestión | Video 41 s | Pregunta por la molestia | WhatsApp | 539 días | Activo | [ver](https://www.facebook.com/ads/library/?id=733986432511970) |
+| 30-dic-2026 | SUPLE Colombia | Citrato de magnesio | Video 47 s | Persona a cámara con la cápsula en la mano | Marco fijo con el frasco | 286 días | Activo | [ver](https://www.facebook.com/ads/library/?id=783796021043895) |
+| 30-dic-2026 | Natural Vit | Probióticos | Video 21 s | Frasco animado que habla | Precio fijo en pantalla | 253 días | Activo | [ver](https://www.facebook.com/ads/library/?id=2366205280537220) |
 
 Punto de partida, estudio del 22-dic-2026 (sin enlaces guardados): Melena de León 371, 332 y 309 días; colágeno 674, 327 y 320; NAD + Resveratrol 393; drenaje hasta 135.
 
@@ -27,6 +34,13 @@ Punto de partida, estudio del 22-dic-2026 (sin enlaces guardados): Melena de Le�
 | Gancho: situación cotidiana en pregunta | Se repite en los 20 | Sí |
 | "Qué pasa si lo tomas 30 días", "no compres sin saber esto" | Se repite | No |
 | Llevar a WhatsApp | 36 de 80 anuncios | Sí |
+| Sale gente de verdad en pantalla | 6 de 7 videos mirados el 30-dic-2026 | No |
+| El producto se ve en uso (en la mano, abriéndolo, mezclándolo, tomándolo) | 6 de 7 | No: foto quieta |
+| El problema se VE en los primeros 3 segundos, no solo se dice | 5 de 7 | A medias, con dibujos |
+| Letras que siguen la voz, en el centro | 4 de 7 | No |
+
+Los 7 son de 251 a 539 días activos. Se miraron 24 cuadros de cada uno; no se escuchó la voz. Cambios de escena: los de tomas variadas (Maka, Be well) cambian cerca de cada 1,5 s; los de una persona hablando casi no cambian. No hace falta lujo: varios parecen grabados con celular en casa.
+No copiar sus promesas: "elimina parásitos", "resultados en 7 días", testimonios.
 
 ## Experimentos (uno a la vez, máximo 2 semanas)
 | Inicio | Idea | De qué ganador salió | Qué se cambia | Gana si… | Resultado |
