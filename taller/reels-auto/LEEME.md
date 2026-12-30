@@ -37,3 +37,10 @@
 - Mirar el resultado ampliado junto al frasco: allí quedan restos de letras.
 - `recorte_cierre` en el config = [y0, y1, x0, x1] sobre 1080x1920, para que el frasco salga entero en la última escena.
 - En reels con producto usar SIEMPRE la foto del catálogo (regla de Jairo); la verde recortada solo si la del catálogo no sirve.
+
+## Estilo nuevo con gente real (30-dic-2026, gustó a Jairo)
+1. Buscar clips con Orshot (`orshot_search_stock_media`, tipo video) y pedir su enlace con `orshot_use_stock_media`. No presentar a esas personas como clientes ni dar testimonios.
+2. Voz: ElevenLabs por Composio (cerca de US$0,08 por 1.000 letras; solo con autorización de Jairo). Turnar George y Sarah.
+3. Tiempos de cada palabra: faster-whisper `base` con `word_timestamps=True`. Leer el wav con `wave` y `numpy`, porque su lector de audio falló.
+4. Armar con `reel_clips.py`. Mirar cuadros y escuchar con `oir.py` antes de programar.
+5. La red de la terminal de Claude no llega a Composio ni se ha probado con Orshot: la muestra se armó en el taller remoto de Composio (`COMPOSIO_REMOTE_WORKBENCH`), en segundo plano porque cada paso tiene 180 s de límite.

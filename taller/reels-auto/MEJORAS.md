@@ -58,17 +58,18 @@ Vigilancia de la competencia: `RADAR.md`.
 | 23-dic-2026 | Voz y visual | Se agregó voz y el frasco al inicio | Le gustó | Sin publicar todavía |
 | 24-dic-2026 | Música y sonido | Efectos de sonido (Earshot) al ritmo de las animaciones | Le gustó la muestra | Sin publicar todavía |
 | 27-dic-2026 | Imágenes | Muestra de carrusel. Frasco real recortado sobre el fondo de la tienda | No se ve del todo bien: queda como mejora pendiente. Mientras, usar la foto del catálogo | Sin publicar |
+| 30-dic-2026 | Voz, imagen y letras | Muestra con clips de gente real, letras palabra por palabra y 3 voces de ElevenLabs | Le gustaron las voces 2 (George) y 3 (Sarah) y las letras sincronizadas. Quiere avanzar cada semana | Muestra, sin publicar |
 | 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Aprobó las piezas del 4 y el 7 de enero | Sin publicar |
 
 ## Herramientas (frente 10): se revisan cada domingo
 Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial, funciona en el entorno de Claude y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia.
 | Para qué | Usamos | Última revisión | Qué le falta |
 |---|---|---|---|
-| Voz | Kokoro `ef_dora` | 23-dic-2026 | Más emoción y pausas |
+| Voz | George `JBFqnCBsd6RMkjVDRZzb` y Sarah `EXAVITQu4vr4xnSDxMaL` (ElevenLabs por Composio), turnándolas. Cada compra de voz necesita autorización de Jairo; sin ella, Kokoro `ef_dora` | 30-dic-2026 | Acento latino; las voces latinas no están permitidas en Composio |
 | Efectos de sonido | Earshot (7 sonidos en `sonidos/`) | 24-dic-2026 | Más variedad |
 | Música | Propia, hecha en `hacer_reel.py` | — | Es muy sencilla |
 | Imágenes | Solo el frasco recortado (rembg) | — | Escenas reales sin dañar la etiqueta |
-| Animación | Pillow + ffmpeg | — | Letras al ritmo de la voz |
+| Animación | `reel_clips.py`: clips de gente real y letras palabra por palabra | 30-dic-2026 | Música suave de fondo; personas más parecidas a los clientes |
 | Publicar y métricas | Composio | — | No llega a grupos ni al perfil personal |
 
 ### Ya revisadas (no repetir antes de 3 meses, salvo cambio grande)
@@ -76,9 +77,9 @@ Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial,
 |---|---|---|
 | 24-dic-2026 | Earshot | Adoptada; a Jairo le gustó la muestra |
 | 24-dic-2026 | RealSFX | No: exige biblioteca propia de sonidos |
-| 30-dic-2026 | ElevenLabs por Composio | Muestra hecha con autorización de Jairo: US$0,056 por 3 voces de 233 letras. Solo deja usar voces públicas básicas (Jessica, George, Sarah); las latinas Cristina y Fernando fueron rechazadas. Falta que Jairo diga si le gustan |
+| 30-dic-2026 | ElevenLabs por Composio | Muestra hecha con autorización de Jairo: US$0,056 por 3 voces de 233 letras. Solo deja usar voces públicas básicas (Jessica, George, Sarah); las latinas Cristina y Fernando fueron rechazadas. A Jairo le gustaron George y Sarah |
 | 30-dic-2026 | Pexels por Composio | No por ahora: Pexels pausó las llaves nuevas (visto por Jairo) |
-| 30-dic-2026 | Clips de Pixabay por Orshot (ya conectado) | Candidata: la búsqueda trae gente real, uso comercial gratis según Orshot, 100 créditos al mes para armar video. Varios clips son horizontales y hay que recortarlos; muestra de 17 s sobre el sueño hecha con 9 tomas de 7 clips, letras palabra por palabra y ffmpeg en el taller de Composio, 0 créditos de Orshot. Falta la opinión de Jairo |
+| 30-dic-2026 | Clips de Pixabay por Orshot (ya conectado) | Candidata: la búsqueda trae gente real, uso comercial gratis según Orshot, 100 créditos al mes para armar video. Varios clips son horizontales y hay que recortarlos; muestra de 17 s sobre el sueño hecha con 9 tomas de 7 clips, letras palabra por palabra y ffmpeg en el taller de Composio, 0 créditos de Orshot. A Jairo le gustó el avance |
 | 30-dic-2026 | Bajar clips de Mixkit o Pexels directo | No: el sitio rechaza a Claude (403) |
 | 24-dic-2026 | Openverse | En reserva: la red de Claude no llega; solo CC0 |
 
