@@ -785,7 +785,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Rico: masticable sabor uva.
 - **Presentación:** 100 unidades · 50 porciones (te dura casi 2 meses)
 - **Modo de uso:** 2 unidades al día. Para mayores de 18 años.
-- **Registro / origen:** INVIMA RSA-0034378-2024
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Colágeno Hidrolizado y Biotina Softnaf
 - **Nombre en el inventario de Leal:** RESVERATROL AMERICAN🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/resveratrol-greensofg.html
@@ -1264,7 +1264,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Natural: extractos de plantas.
 - **Presentación:** 60 cápsulas (te dura 1 mes)
 - **Modo de uso:** 2 cápsulas al día. Embarazadas, lactantes o personas con medicamentos: consultar al médico.
-- **Registro / origen:** Registro SD2023-0003687 · Hecho en USA
+- **Registro / origen:** Sin registro comprobado (30-dic-2026) · Hecho en USA
 - **Nombre en el inventario de Leal:** BURURAN
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/bururan.html
 
@@ -1511,7 +1511,7 @@ Precauciones: embarazadas, lactantes, personas que toman medicamentos o tienen a
   - Sin mal aliento: en cápsula blanda, fácil de tomar.
 - **Presentación:** 100 unidades · 50 porciones (te dura 50 días)
 - **Modo de uso:** 2 unidades al día. Para mayores de 18 años. Si te da alergia o molestia, deja de tomarlo.
-- **Registro / origen:** INVIMA RSA-0034378-2024 · Hecho en Colombia
+- **Registro / origen:** Sin registro comprobado (30-dic-2026) · Hecho en Colombia
 - **Se combina con:** Probióticos y Prebióticos Softnaf
 - **Nombre en el inventario de Leal:** GARLIC PARSLEY AJO🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/ajo-perejil.html
