@@ -61,6 +61,24 @@ Vigilancia de la competencia: `RADAR.md`.
 | 30-dic-2026 | Voz, imagen y letras | Muestra con clips de gente real, letras palabra por palabra y 3 voces de ElevenLabs | Le gustaron las voces 2 (George) y 3 (Sarah) y las letras sincronizadas. Quiere avanzar cada semana | Muestra, sin publicar |
 | 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Aprobó las piezas del 4 y el 7 de enero | Sin publicar |
 
+## Plan de mejora (Jairo, 30-dic-2026: avanzar cada semana)
+Una mejora por semana, para saber cuál ayudó. Orden propuesto por Claude:
+| Semana | Mejora | Estado |
+|---|---|---|
+| 4-ene-2027 | Reels con gente real, letras palabra por palabra, voces George y Sarah. Carruseles con fotos reales de fondo | Reels: aprobado. Carruseles: muestra hecha el 30-dic con el tema de la barriga, falta el sí de Jairo |
+| 11-ene-2027 | Música suave y sonidos en los cambios de escena | Pendiente |
+| 18-ene-2027 | Comparar dos comienzos | Pendiente |
+| 25-ene-2027 | Primer video con producto real en uso, grabado por Jairo, de un producto que se pueda anunciar | Pendiente |
+| Por definir | Personaje propio estilo película animada 3D | Falta el sí de Jairo a la muestra |
+| Cada domingo | Buscar herramientas de edición, video, voces, imágenes y avatares | En la tarea del radar |
+
+### Imágenes y avatares: revisión del 30-dic-2026
+- Fotos reales gratis de Unsplash y Pixabay por Orshot: muestra hecha, sin gasto. Revisar que no salgan marcas (en una foto apareció la de una gaseosa) y no usar fotos de embarazadas para hablar de hinchazón.
+- Gemini por Composio, imágenes: cerca de US$0,034 cada una. Solo recibe texto, no la foto del frasco: sirve para fondos y personajes, no para el producto. Sin probar.
+- Gemini Omni por Composio, video: US$0,07 por segundo en 720p, de 3 a 15 segundos, solo desde texto; el personaje puede cambiar entre clips. Sin probar.
+- Avatar realista que habla (HeyGen, Kling Avatar): cerca de US$0,05 por segundo, no conectado. Sin probar.
+- Regla de Meta desde el 2-dic-2026: imágenes, videos y voces que parecen reales y son de inteligencia artificial llevan etiqueta, o Instagram no los recomienda. Los dibujos y personajes claramente animados no la necesitan por la imagen, pero sí si la voz suena real. La tarea diaria pone `is_ai_generated: true` en todos los reels; en carruseles solo si la pieza trae `"imagen_ia": true`. El personaje no puede ser uno conocido, ni hacerse pasar por médico o cliente.
+
 ## Herramientas (frente 10): se revisan cada domingo
 Regla (actualizada por Jairo el 30-dic-2026): cada domingo se buscan herramientas nuevas de EDICIÓN de video, CREACIÓN de video y VOCES, gratis o económicas, porque la inteligencia artificial cambia rápido. Si no aparece una mejor, se sigue con la actual. Una nueva solo reemplaza a la actual si permite uso comercial, Claude la puede usar y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia, no se conecta y no se paga.
 Gasto autorizado por Jairo (30-dic-2026): hasta $1.000 pesos por semana del saldo de Composio, SOLO para las voces de los reels. Tope práctico: 3.000 letras por semana, contando repeticiones. No se acumula. Probar una herramienta de pago distinta necesita otro sí.
