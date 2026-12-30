@@ -76,9 +76,9 @@ Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial,
 |---|---|---|
 | 24-dic-2026 | Earshot | Adoptada; a Jairo le gustó la muestra |
 | 24-dic-2026 | RealSFX | No: exige biblioteca propia de sonidos |
-| 30-dic-2026 | ElevenLabs por Composio | Candidata, sin probar: cerca de US$0,08 por 1.000 letras, sin cuenta propia. Falta el sí de Jairo al gasto |
+| 30-dic-2026 | ElevenLabs por Composio | Muestra hecha con autorización de Jairo: US$0,056 por 3 voces de 233 letras. Solo deja usar voces públicas básicas (Jessica, George, Sarah); las latinas Cristina y Fernando fueron rechazadas. Falta que Jairo diga si le gustan |
 | 30-dic-2026 | Pexels por Composio | No por ahora: Pexels pausó las llaves nuevas (visto por Jairo) |
-| 30-dic-2026 | Clips de Pixabay por Orshot (ya conectado) | Candidata: la búsqueda trae gente real, uso comercial gratis según Orshot, 100 créditos al mes para armar video. Varios clips son horizontales y hay que recortarlos; falta hacer la muestra |
+| 30-dic-2026 | Clips de Pixabay por Orshot (ya conectado) | Candidata: la búsqueda trae gente real, uso comercial gratis según Orshot, 100 créditos al mes para armar video. Varios clips son horizontales y hay que recortarlos; muestra de 17 s sobre el sueño hecha con 9 tomas de 7 clips, letras palabra por palabra y ffmpeg en el taller de Composio, 0 créditos de Orshot. Falta la opinión de Jairo |
 | 30-dic-2026 | Bajar clips de Mixkit o Pexels directo | No: el sitio rechaza a Claude (403) |
 | 24-dic-2026 | Openverse | En reserva: la red de Claude no llega; solo CC0 |
 
