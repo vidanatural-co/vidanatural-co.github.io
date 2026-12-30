@@ -1,0 +1,44 @@
+{
+ "paleta": 2,
+ "escenas": [
+  {
+   "dibujo": "d_duo.png",
+   "titulo": "Dos frascos\npor $130.000",
+   "texto": "Por separado: $140.000"
+  },
+  {
+   "dibujo": "d_camion.png",
+   "titulo": "Envío gratis",
+   "texto": "A todo el país"
+  },
+  {
+   "dibujo": "d_puerta.png",
+   "titulo": "Pagas cuando\nlo recibes",
+   "texto": "Primero llega a tu casa,\ndespués pagas"
+  },
+  {
+   "dibujo": "d_duo.png",
+   "titulo": "Melena de León\ny Ashwagandha",
+   "texto": "Caramelos blandos.\nCada frasco te dura 1 mes"
+  },
+  {
+   "dibujo": "d_lista.png",
+   "titulo": "Con registro\nINVIMA",
+   "texto": "NSA-002039-2025\nNSA-2039-2025"
+  },
+  {
+   "dibujo": "d_chat.png",
+   "titulo": "Escríbeme\npor WhatsApp",
+   "texto": "No son medicamentos.\nNo en embarazo ni lactancia"
+  }
+ ],
+ "voz": [
+  "Dos frascos por ciento treinta mil pesos. Mira lo que incluye.",
+  "El envío es gratis, a todo el país.",
+  "Y no pagas por adelantado. Primero lo recibes en tu casa, y ahí pagas.",
+  "Te llega melena de león para el día, y ashwagandha para la noche. Cada frasco te dura un mes.",
+  "Los dos tienen registro INVIMA.",
+  "Toca el botón y escríbeme por WhatsApp. No son medicamentos. Si estás en embarazo, lactancia o tomas medicinas, consulta antes a tu médico."
+ ],
+ "salida": "anuncioB.mp4"
+}

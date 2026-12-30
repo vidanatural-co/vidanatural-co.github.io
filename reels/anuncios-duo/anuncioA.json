@@ -1,0 +1,44 @@
+{
+ "paleta": 0,
+ "escenas": [
+  {
+   "dibujo": "d_duo.png",
+   "titulo": "Uno tiene nombre\nde león. El otro\nhuele a caballo",
+   "texto": "¿Los conoces?"
+  },
+  {
+   "dibujo": "d_melena.png",
+   "titulo": "Melena de León",
+   "texto": "No es un animal: es un hongo.\nLe cuelgan hilos, como una melena"
+  },
+  {
+   "dibujo": "d_ashwa.png",
+   "titulo": "Ashwagandha",
+   "texto": "Su nombre significa “olor a caballo”.\nDicen que así huele la raíz"
+  },
+  {
+   "dibujo": "d_duo.png",
+   "titulo": "Dúo Día y Noche",
+   "texto": "Melena durante el día,\nashwagandha en la noche"
+  },
+  {
+   "dibujo": "d_puerta.png",
+   "titulo": "$130.000 los dos",
+   "texto": "Envío gratis a todo el país\nPagas al recibir"
+  },
+  {
+   "dibujo": "d_chat.png",
+   "titulo": "Escríbeme\npor WhatsApp",
+   "texto": "No son medicamentos.\nNo en embarazo ni lactancia"
+  }
+ ],
+ "voz": [
+  "Uno tiene nombre de león. El otro huele a caballo. ¿Los conoces?",
+  "La melena de león no es un animal. Es un hongo, y le cuelgan hilos, como una melena.",
+  "Y ashwagandha significa olor a caballo. Dicen que así huele la raíz.",
+  "Juntos son el dúo día y noche. La melena, durante el día. La ashwagandha, en la noche.",
+  "Los dos frascos por ciento treinta mil pesos. El envío es gratis, y pagas cuando los recibes.",
+  "Toca el botón y escríbeme por WhatsApp. No son medicamentos. Si estás en embarazo, lactancia o tomas medicinas, consulta antes a tu médico."
+ ],
+ "salida": "anuncioA.mp4"
+}
