@@ -83,7 +83,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos, sin pastillas duras.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando sabor naranja
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Aceite de Orégano 6.000 mg con Semilla Negra
 - **Nombre en el inventario de Leal:** VITAMINA C SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/vitamina-c.html
@@ -101,7 +101,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos en la noche.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente en la noche.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Magnesium Complex
 - **Nombre en el inventario de Leal:** ASHAGUA SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/ashwagandha.html
@@ -191,7 +191,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Rápida acción: formato líquido fácil de tomar.
 - **Presentación:** 500 ml (te dura de 2 a 4 semanas)
 - **Modo de uso:** 15 a 30 ml al día, antes de las comidas principales.
-- **Registro / origen:** INVIMA SD2023-0002470-R1
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Turkesterone con Tongkat Ali
 - **Nombre en el inventario de Leal:** VITAFER ORIGINAL🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/vitafer-l.html
@@ -245,7 +245,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con comida.
-- **Registro / origen:** INVIMA NSA-2038-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Biotina Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** VITAMINA E SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/vitamina-e.html
@@ -281,7 +281,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Piel: apoya una piel con más vitalidad.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente con la comida principal.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina E Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** RESVERA Y B3 SANAF 🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/resveratrol-b3.html
@@ -299,7 +299,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Sin amargor: en caramelo blando, fácil de tomar.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
-- **Registro / origen:** INVIMA NSA-2038-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Ashwagandha Softnaf 500 mg
 - **Nombre en el inventario de Leal:** CLORURO MAGNESI SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/cloruro-magnesio.html
@@ -317,7 +317,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: un caramelo blando antes de dormir.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 1 caramelo blando 30 minutos antes de dormir.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Ashwagandha KSM-66 6.700 mg con Hierba de San Juan
 - **Nombre en el inventario de Leal:** MELATONINA SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/melatonina.html
@@ -335,7 +335,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con comida.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Colgenwell
 - **Nombre en el inventario de Leal:** BIOTINA SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/biotina.html
@@ -407,7 +407,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con agua.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** CALOSTRO BOVIN SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/calostro-500.html
@@ -425,7 +425,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Protección: el relleno líquido protege las bacterias del ácido del estómago.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente antes de la primera comida.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Orégano Softnaf 500 mg
 - **Nombre en el inventario de Leal:** PROBIOTICOS SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/probioticos.html
@@ -497,7 +497,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Práctico: cápsulas blandas fáciles de tomar.
 - **Presentación:** 100 cápsulas blandas · 33 porciones (te dura 1 mes)
 - **Modo de uso:** 3 cápsulas blandas al día con una comida principal.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** COLAGE HIDRO BIOTINA SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/colageno-biotina.html
@@ -551,7 +551,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con una comida que tenga grasas saludables.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Calci+
 - **Nombre en el inventario de Leal:** VITAMINA D SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/vitamina-d.html
@@ -569,7 +569,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Suave con tu estómago: en caramelo blando.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente con alimentos.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Melatonina Softnaf
 - **Nombre en el inventario de Leal:** CITRATO MALATO SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/magnesio-triple.html
@@ -587,7 +587,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Natural: extracto de planta.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con comida.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Probióticos y Prebióticos Softnaf
 - **Nombre en el inventario de Leal:** OREGANO SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/oregano-softnaf.html
@@ -605,7 +605,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos, con agua.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día con abundante agua.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** CRANBERRY SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/cranberry.html
@@ -623,7 +623,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Sin acidez: no daña el esmalte de tus dientes como el vinagre líquido.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, antes de la comida principal.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Probióticos y Prebióticos Softnaf
 - **Nombre en el inventario de Leal:** VINAGRE MANZA SANAF
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/vinagre-manzana.html
@@ -641,7 +641,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelos blandos.
 - **Presentación:** 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día, preferiblemente con comida.
-- **Registro / origen:** INVIMA NSA-2039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina D Softnaf
 - **Nombre en el inventario de Leal:** CALCIO SANAF CAP
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/calcio.html
@@ -893,7 +893,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Natural: hongo de origen natural.
 - **Presentación:** 100 unidades · 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día.
-- **Registro / origen:** INVIMA NSA-002039-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Ginkgo Biloba 120 mg
 - **Nombre en el inventario de Leal:** MELENA LEON SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/melena-leon.html
@@ -911,7 +911,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelo blando.
 - **Presentación:** 100 unidades · 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día.
-- **Registro / origen:** INVIMA NSA-002038-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Vitamina C Softnaf 1.000 mg
 - **Nombre en el inventario de Leal:** ZINC SANAF🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/zinc-softnaf.html
@@ -1053,7 +1053,7 @@ Enlace de cada producto: https://vidanatural-co.github.io/jairo/p/<foto-sin-.jpg
   - Fácil de tomar: caramelo blando.
 - **Presentación:** 100 unidades · 33 porciones (te dura 1 mes) · Caramelo blando
 - **Modo de uso:** 3 caramelos blandos al día.
-- **Registro / origen:** INVIMA NSA-002038-2025
+- **Registro / origen:** Sin registro comprobado (30-dic-2026)
 - **Se combina con:** Selerb NAD+ Men's Complex
 - **Nombre en el inventario de Leal:** MACA Roja negra Sanaf🔹️
 - **Enlace:** https://vidanatural-co.github.io/jairo/p/maca.html
