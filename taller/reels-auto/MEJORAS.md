@@ -65,11 +65,11 @@ Vigilancia de la competencia: `RADAR.md`.
 Una mejora por semana, para saber cuál ayudó. Orden propuesto por Claude:
 | Semana | Mejora | Estado |
 |---|---|---|
-| 4-ene-2027 | Reels con gente real, letras palabra por palabra, voces George y Sarah. Carruseles con fotos reales de fondo | Reels: aprobado. Carruseles: muestra hecha el 30-dic con el tema de la barriga, falta el sí de Jairo |
+| 4-ene-2027 | Reels con gente real, letras palabra por palabra, voces George y Sarah. Carruseles con fotos reales de fondo | Reels: aprobado. Carruseles: Jairo aprobó el de la barriga el 30-dic |
 | 11-ene-2027 | Música suave y sonidos en los cambios de escena | Pendiente |
 | 18-ene-2027 | Comparar dos comienzos | Pendiente |
 | 25-ene-2027 | Primer video con producto real en uso, grabado por Jairo, de un producto que se pueda anunciar | Pendiente |
-| Por definir | Personaje propio estilo película animada 3D | Falta el sí de Jairo a la muestra |
+| Por definir | Personaje propio estilo película animada 3D | En pausa: el 30-dic Jairo dijo que no se hiciera la muestra. No volver a proponerla salvo que la pida o salga algo mucho mejor o gratis |
 | Cada domingo | Buscar herramientas de edición, video, voces, imágenes y avatares | En la tarea del radar |
 
 ### Imágenes y avatares: revisión del 30-dic-2026

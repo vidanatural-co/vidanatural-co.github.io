@@ -46,3 +46,9 @@
 5. La red de la terminal de Claude no llega a Composio ni se ha probado con Orshot: la muestra se armó en el taller remoto de Composio (`COMPOSIO_REMOTE_WORKBENCH`), en segundo plano porque cada paso tiene 180 s de límite.
 6. Para bajar `reel_clips.py` al taller remoto: https://raw.githubusercontent.com/vidanatural-co/vidanatural-co.github.io/main/taller/reels-auto/reel_clips.py. Allá instalar `imageio-ffmpeg pillow faster-whisper`; letra Poppins-ExtraBold desde el GitHub google/fonts (ofl/poppins).
 7. El reel terminado: `upload_local_file` en el taller remoto, y pasar ese enlace a `orshot_upload_brand_video` (parámetro `file`). La dirección https://storage.orshot.com/... que devuelve va en "archivos" de programacion.json; la tarea diaria la reconoce.
+
+## Carrusel con fotos reales (30-dic-2026)
+1. Buscar fotos con Orshot (`orshot_search_stock_media`, tipo photo, vertical) y pedir su enlace con `orshot_use_stock_media`.
+2. Armar con `carrusel_fotos.py` en el taller remoto de Composio, que sí puede bajar las fotos. Mirar todas las láminas: marcas a la vista, caras tapadas, textos cortados.
+3. Subir cada lámina con `upload_local_file` y luego `orshot_upload_brand_image` (parámetro `file`). Las direcciones de storage.orshot.com van en "archivos", en orden.
+4. No usar embarazadas para hablar de hinchazón ni personas de forma vergonzosa. Son fotos reales: no llevan etiqueta de inteligencia artificial.
