@@ -40,7 +40,9 @@
 
 ## Estilo nuevo con gente real (30-dic-2026, gustó a Jairo)
 1. Buscar clips con Orshot (`orshot_search_stock_media`, tipo video) y pedir su enlace con `orshot_use_stock_media`. No presentar a esas personas como clientes ni dar testimonios.
-2. Voz: ElevenLabs por Composio (cerca de US$0,08 por 1.000 letras; solo con autorización de Jairo). Turnar George y Sarah.
+2. Voz: ElevenLabs por Composio (cerca de US$0,08 por 1.000 letras; tope de 3.000 letras por semana, ver MEJORAS.md). Turnar George y Sarah. Ajustes usados: estabilidad 0,4, parecido 0,8, estilo 0,35. Herramienta: `ELEVENLABS_TEXT_TO_SPEECH`.
 3. Tiempos de cada palabra: faster-whisper `base` con `word_timestamps=True`. Leer el wav con `wave` y `numpy`, porque su lector de audio falló.
 4. Armar con `reel_clips.py`. Mirar cuadros y escuchar con `oir.py` antes de programar.
 5. La red de la terminal de Claude no llega a Composio ni se ha probado con Orshot: la muestra se armó en el taller remoto de Composio (`COMPOSIO_REMOTE_WORKBENCH`), en segundo plano porque cada paso tiene 180 s de límite.
+6. Para bajar `reel_clips.py` al taller remoto: https://raw.githubusercontent.com/vidanatural-co/vidanatural-co.github.io/main/taller/reels-auto/reel_clips.py. Allá instalar `imageio-ffmpeg pillow faster-whisper`; letra Poppins-ExtraBold desde el GitHub google/fonts (ofl/poppins).
+7. El reel terminado: `upload_local_file` en el taller remoto, y pasar ese enlace a `orshot_upload_brand_video` (parámetro `file`). La dirección https://storage.orshot.com/... que devuelve va en "archivos" de programacion.json; la tarea diaria la reconoce.

@@ -62,10 +62,14 @@ Vigilancia de la competencia: `RADAR.md`.
 | 27-dic-2026 | Textos | Probióticos y Melena sin "suplemento dietario" ni promesas de salud: ahora cuentan una curiosidad y lo que trae el frasco | Aprobó las piezas del 4 y el 7 de enero | Sin publicar |
 
 ## Herramientas (frente 10): se revisan cada domingo
-Regla: una nueva solo reemplaza a la actual si es gratis, permite uso comercial, funciona en el entorno de Claude y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia.
+Regla (actualizada por Jairo el 30-dic-2026): cada domingo se buscan herramientas nuevas de EDICIÓN de video, CREACIÓN de video y VOCES, gratis o económicas, porque la inteligencia artificial cambia rápido. Si no aparece una mejor, se sigue con la actual. Una nueva solo reemplaza a la actual si permite uso comercial, Claude la puede usar y gana al comparar dos muestras del MISMO reel. Jairo escoge; sin su sí no se cambia, no se conecta y no se paga.
+Gasto autorizado por Jairo (30-dic-2026): hasta $1.000 pesos por semana del saldo de Composio, SOLO para las voces de los reels. Tope práctico: 3.000 letras por semana, contando repeticiones. No se acumula. Probar una herramienta de pago distinta necesita otro sí.
+| Semana (lunes) | Letras de voz usadas |
+|---|---|
+
 | Para qué | Usamos | Última revisión | Qué le falta |
 |---|---|---|---|
-| Voz | George `JBFqnCBsd6RMkjVDRZzb` y Sarah `EXAVITQu4vr4xnSDxMaL` (ElevenLabs por Composio), turnándolas. Cada compra de voz necesita autorización de Jairo; sin ella, Kokoro `ef_dora` | 30-dic-2026 | Acento latino; las voces latinas no están permitidas en Composio |
+| Voz | George `JBFqnCBsd6RMkjVDRZzb` y Sarah `EXAVITQu4vr4xnSDxMaL` (ElevenLabs por Composio), turnándolas. Dentro del tope semanal; si se acaba el tope o el saldo, Kokoro `ef_dora` | 30-dic-2026 | Acento latino; las voces latinas no están permitidas en Composio |
 | Efectos de sonido | Earshot (7 sonidos en `sonidos/`) | 24-dic-2026 | Más variedad |
 | Música | Propia, hecha en `hacer_reel.py` | — | Es muy sencilla |
 | Imágenes | Solo el frasco recortado (rembg) | — | Escenas reales sin dañar la etiqueta |
