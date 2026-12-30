@@ -1,0 +1,35 @@
+{
+ "foto": "v097.jpg",
+ "paleta": 0,
+ "gancho": "¿Cuántos frascos\nhay en tu mesa\nde noche?",
+ "problema": "El colágeno, el omega,\nla cúrcuma, el magnesio…",
+ "puente": "¿Y si vinieran juntos?",
+ "clave": "En una sola\ncopa al día",
+ "nombre": "Blue Line",
+ "dosis": "$50.000 · Envío gratis",
+ "titulo4": "Lo que trae\nla botella",
+ "beneficios": [
+  [
+   "Colágeno y omega 3",
+   "con cúrcuma y resveratrol"
+  ],
+  [
+   "Calcio y magnesio",
+   "y vitamina K"
+  ],
+  [
+   "1 copa de 15 ml al día",
+   "te dura 24 días"
+  ]
+ ],
+ "invima": "INVIMA RSA-0089-2025 · No es un medicamento",
+ "whatsapp": "312 419 3061",
+ "voz": [
+  "¿Cuántos frascos tienes en la mesa de noche?",
+  "El del colágeno, el del omega, el de la cúrcuma, el del magnesio. ¿Y si vinieran todos juntos, en una sola copa?",
+  "Eso es Blu Lain. Una bebida para adultos, que se toma una vez al día.",
+  "Trae colágeno, omega tres, cúrcuma, calcio y magnesio. Es una copita al día, y la botella te dura veinticuatro días.",
+  "¿La quieres? Escríbeme la palabra copa al WhatsApp. El envío es gratis, y pagas cuando la recibes."
+ ],
+ "salida": "blueline.mp4"
+}

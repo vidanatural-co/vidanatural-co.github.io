@@ -1,0 +1,44 @@
+{
+ "paleta": 2,
+ "escenas": [
+  {
+   "dibujo": "d_vaso.png",
+   "titulo": "La sed no\nsiempre avisa",
+   "texto": "4 cosas que vale\nla pena saber"
+  },
+  {
+   "dibujo": "d_colores.png",
+   "titulo": "1. Mira el color",
+   "texto": "Orina oscura: puede que\nte falte agua"
+  },
+  {
+   "dibujo": "d_cara.png",
+   "titulo": "2. Boca seca\ny cansancio",
+   "texto": "A veces también mareo"
+  },
+  {
+   "dibujo": "d_sol.png",
+   "titulo": "3. Mucho sol,\npoca agua",
+   "texto": "Con calor, toma\nantes de sentir sed"
+  },
+  {
+   "dibujo": "d_papas.png",
+   "titulo": "4. Tus papás\nsienten menos sed",
+   "texto": "Con los años la sed avisa tarde.\nOfréceles agua"
+  },
+  {
+   "dibujo": "d_compartir.png",
+   "titulo": "Mándaselo a quien\nsolo toma tinto",
+   "texto": "Confusión o desmayo: urgencias.\n¿Riñón o corazón? Pregunta cuánta"
+  }
+ ],
+ "voz": [
+  "La sed no siempre avisa. Mira cuatro cosas que vale la pena saber.",
+  "Uno. Mira el color. Si la orina sale oscura, puede que te falte agua.",
+  "Dos. Boca seca y cansancio. A veces también da mareo.",
+  "Tres. Mucho sol y poca agua. Cuando haga calor, toma antes de sentir sed.",
+  "Cuatro. Tus papás. Con los años, la sed avisa más tarde. Ofréceles agua, aunque no la pidan.",
+  "Si hay confusión o desmayo, ve a urgencias. Y si sufres del riñón o del corazón, pregúntale a tu médico cuánta agua tomar."
+ ],
+ "salida": "agua.mp4"
+}

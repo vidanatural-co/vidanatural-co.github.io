@@ -48,6 +48,10 @@ Reglas para cualquier opción: datos solo de la base de productos y la hoja de p
 ## Oferta fija (Jairo, 28-dic-2026)
 Envío gratis a todo el país, desde 1 unidad, y pago al recibir. Decirlo en toda pieza con producto y en los anuncios. No va en las piezas solo de salud.
 
+## Publicación diaria sin aprobación previa (Jairo, 29-dic-2026)
+Desde el 4-ene-2027 sale 1 pieza por día, también sábado y domingo. Claude las hace y las publica sin mostrárselas antes. Esto reemplaza la aprobación pieza por pieza y las "5 por semana". No autoriza gastar dinero ni usar otras páginas o redes.
+Vigilancia de la competencia: `RADAR.md`.
+
 ## Historial
 | Fecha | Frente | Qué se cambió | Qué dijo Jairo | Resultado |
 |---|---|---|---|---|

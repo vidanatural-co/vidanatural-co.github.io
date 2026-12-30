@@ -1,0 +1,44 @@
+{
+ "paleta": 1,
+ "escenas": [
+  {
+   "dibujo": "d_reloj.png",
+   "titulo": "Son las 2 a. m.\ny tú despierta",
+   "texto": "4 cosas que te\nroban el sueño"
+  },
+  {
+   "dibujo": "d_taza.png",
+   "titulo": "1. El tinto\nde la tarde",
+   "texto": "La cafeína puede tardar de\n6 a 8 horas en irse"
+  },
+  {
+   "dibujo": "d_plato.png",
+   "titulo": "2. Cenar pesado\ny acostarte ya",
+   "texto": "Deja pasar un par de horas"
+  },
+  {
+   "dibujo": "d_luna.png",
+   "titulo": "3. La siesta larga",
+   "texto": "Si duermes mal de noche,\nmáximo 20 minutos"
+  },
+  {
+   "dibujo": "d_lista.png",
+   "titulo": "4. Cada noche\nuna hora distinta",
+   "texto": "Acuéstate y levántate\nsiempre a la misma hora"
+  },
+  {
+   "dibujo": "d_compartir.png",
+   "titulo": "Mándaselo a quien\nte escribe a las 2",
+   "texto": "Si dormir mal ya es costumbre,\nconsulta a tu médico"
+  }
+ ],
+ "voz": [
+  "¿Son las dos de la mañana y tú sigues despierta? Mira cuatro cosas que te roban el sueño.",
+  "Uno. El tinto de la tarde. La cafeína puede tardar entre seis y ocho horas en salir del cuerpo.",
+  "Dos. Cenar pesado y acostarte de una vez. Deja pasar un par de horas.",
+  "Tres. La siesta larga. Si de noche duermes mal, que no pase de veinte minutos.",
+  "Cuatro. Acostarte cada noche a una hora distinta. Tu cuerpo descansa mejor con un horario fijo.",
+  "Y si dormir mal ya es costumbre, consulta a tu médico. Mándale este video a quien te escribe a las dos de la mañana."
+ ],
+ "salida": "sueno.mp4"
+}
