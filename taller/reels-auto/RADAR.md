@@ -45,6 +45,7 @@ No copiar sus promesas: "elimina parásitos", "resultados en 7 días", testimoni
 ## Experimentos (uno a la vez, máximo 2 semanas)
 | Inicio | Idea | De qué ganador salió | Qué se cambia | Gana si… | Resultado |
 |---|---|---|---|---|---|
+| 4-ene-2027 (termina el 17-ene) | Reel animado con muñequitos de palitos | De ninguno: idea de Jairo, 30-dic-2026 | 1 reel solo de salud por semana (semanas del 4 y del 11-ene) en vez de clips de gente real. Todo lo demás igual: voz, letras, duración. Cómo hacerlo: LEEME.md, "Reel con muñequitos" | Sus vistas superan la mediana de los otros reels de su misma semana, en las dos semanas. Con 2 reels es una pista, no una prueba | |
 
 ## Marcador propio (mediana de vistas por semana)
 | Semana | Reel FB | Reel IG | Carrusel FB | Carrusel IG | Guardados + compartidos | Mensajes (los cuenta Jairo) |

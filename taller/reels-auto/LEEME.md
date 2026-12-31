@@ -52,3 +52,12 @@
 2. Armar con `carrusel_fotos.py` en el taller remoto de Composio, que sí puede bajar las fotos. Mirar todas las láminas: marcas a la vista, caras tapadas, textos cortados.
 3. Subir cada lámina con `upload_local_file` y luego `orshot_upload_brand_image` (parámetro `file`). Las direcciones de storage.orshot.com van en "archivos", en orden.
 4. No usar embarazadas para hablar de hinchazón ni personas de forma vergonzosa. Son fotos reales: no llevan etiqueta de inteligencia artificial.
+
+## Reel con muñequitos (experimento del 4 al 17-ene-2027, pedido por Jairo el 30-dic-2026)
+- Va dentro del contenido orgánico normal, no como muestra aparte: 1 reel por semana, solo de salud, sin producto. Reemplaza a uno de clips de gente real; no se agrega una pieza de más.
+- Aún no se ha hecho ninguno. Animar con código propio (Pillow + ffmpeg) en el taller remoto de Composio, en segundo plano. No instalar la habilidad "Stickman Video Director": Jairo la descartó.
+- Dibujo: muñequito original de línea gruesa sobre fondo claro liso con los colores de la marca, 1 o 2 objetos por escena y sin parecerse a personajes conocidos. Que cada escena MUESTRE lo que dice la voz y que el muñequito se mueva (brazos, piernas, cara); no una imagen quieta.
+- Igual que los demás reels: problema a la vista en los primeros 3 segundos, 25 a 40 s, voz George o Sarah dentro del mismo tope semanal, letras palabra por palabra sin tapar el dibujo, fuentes oficiales y cuándo consultar al médico.
+- Nada que ridiculice el cuerpo o a personas enfermas.
+- Pasa las mismas dos revisiones (mirar cuadros y `oir.py`). Si no queda bien, cambiarlo por un reel de clips y avisar a Jairo.
+- En programacion.json lleva "experimento": "munequitos" para poder medirlo. Al terminar, anotar el resultado en RADAR.md.
